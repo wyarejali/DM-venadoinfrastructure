@@ -1,0 +1,13 @@
+{
+    "redirects": [{ "source": "/index.html", "destination": "/", "permanent": true }],
+    "headers": [
+        {
+            "source": "/google1ae3a504bc7e0722.html",
+            "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+        },
+        {
+            "source": "/(css|js|img)/(.*)",
+            "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+        }
+    ]
+}
