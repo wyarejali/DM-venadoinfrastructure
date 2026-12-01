@@ -1,26 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Venado Infrastructure | Dirt, Utilities, Concrete — Self-Performed Sitework</title>
-<meta name="description" content="Venado Infrastructure moves the dirt, lays the utilities and pours the concrete that every project starts with. Own iron, own crews, and quantities we stand behind. Add us to your bid list.">
-<meta name="theme-color" content="#0D160D">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Venado Infrastructure | Dirt, Utilities, Concrete — Self-Performed Sitework</title>
+        <meta
+            name="description"
+            content="Venado Infrastructure moves the dirt, lays the utilities and pours the concrete that every project starts with. Own iron, own crews, and quantities we stand behind. Add us to your bid list." />
+        <meta name="theme-color" content="#0D160D" />
 
-<link rel="icon" href="img/brand/venado-antler-logo.png" sizes="any">
-<link rel="apple-touch-icon" href="img/brand/venado-antler-logo.png">
+        <link rel="icon" href="img/brand/venado-antler-logo.png" sizes="any" />
+        <link rel="apple-touch-icon" href="img/brand/venado-antler-logo.png" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@0,0,9..144,300..700&family=Archivo:wght@300..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@0,0,9..144,300..700&family=Archivo:wght@300..600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+            rel="stylesheet" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <div class="progress" id="progress" aria-hidden="true"></div>
 
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="progress" id="progress" aria-hidden="true"></div>
-
-<!--
+        <!--
   ==========================================================================
   THE DATA RULE — read before editing.
 
@@ -51,927 +54,2293 @@
   ==========================================================================
 -->
 
-<!-- Glyphs, defined once and referenced where needed. -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="i-doc" viewBox="0 0 24 30">
-    <path d="M1 1h13l9 9v19H1z"/><path d="M14 1v9h9"/>
-  </symbol>
-  <symbol id="i-arrow" viewBox="0 0 16 16">
-    <path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-  </symbol>
-</svg>
+        <!-- Glyphs, defined once and referenced where needed. -->
+        <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+            <symbol id="i-doc" viewBox="0 0 24 30">
+                <path d="M1 1h13l9 9v19H1z" />
+                <path d="M14 1v9h9" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 16 16">
+                <path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" />
+            </symbol>
+        </svg>
 
+        <!-- ============================== HEADER ============================== -->
+        <header class="header" id="header">
+            <div class="header__inner">
+                <a class="brand" href="#top" aria-label="Venado Infrastructure, home">
+                    <img
+                        class="antler brand__mark"
+                        src="img/brand/venado-antler-logo.png"
+                        alt=""
+                        width="534"
+                        height="626"
+                        decoding="async" />
+                    <span class="brand__type">
+                        <span class="brand__word">Venado</span>
+                        <span class="brand__div">Infrastructure</span>
+                    </span>
+                </a>
 
-<!-- ============================== HEADER ============================== -->
-<header class="header" id="header">
-  <div class="header__inner">
+                <nav class="nav" id="nav" aria-label="Primary">
+                    <ul class="nav__list">
+                        <li><a class="nav__link" href="#top" data-nav="top">Home</a></li>
+                        <li><a class="nav__link" href="#capabilities" data-nav="capabilities">Capabilities</a></li>
+                        <li><a class="nav__link" href="#quantities" data-nav="quantities">Quantities</a></li>
+                        <li><a class="nav__link" href="#equipment" data-nav="equipment">Equipment</a></li>
+                        <li><a class="nav__link" href="#projects" data-nav="projects">Projects</a></li>
+                        <li><a class="nav__link" href="#bid" data-nav="bid">Bid-Ready</a></li>
+                    </ul>
 
-    <a class="brand" href="#top" aria-label="Venado Infrastructure, home">
-      <img class="antler brand__mark" src="img/brand/venado-antler-logo.png" alt="" width="534" height="626" decoding="async">
-      <span class="brand__type">
-        <span class="brand__word">Venado</span>
-        <span class="brand__div">Infrastructure</span>
-      </span>
-    </a>
+                    <!-- The primary action on this site, in the bar and in the drawer. -->
+                    <a class="btn btn--foil btn--sm nav__cta" href="#invitation">
+                        <span>Add Us To Your Bid List</span>
+                    </a>
 
-    <nav class="nav" id="nav" aria-label="Primary">
-      <ul class="nav__list">
-        <li><a class="nav__link" href="#top" data-nav="top">Home</a></li>
-        <li><a class="nav__link" href="#capabilities" data-nav="capabilities">Capabilities</a></li>
-        <li><a class="nav__link" href="#quantities" data-nav="quantities">Quantities</a></li>
-        <li><a class="nav__link" href="#equipment" data-nav="equipment">Equipment</a></li>
-        <li><a class="nav__link" href="#projects" data-nav="projects">Projects</a></li>
-        <li><a class="nav__link" href="#bid" data-nav="bid">Bid-Ready</a></li>
-      </ul>
+                    <div class="nav__foot">
+                        <span>
+                            Estimating &mdash;
+                            <span class="dn dn--light">[&nbsp;email@venadoinfrastructure.com&nbsp;]</span>
+                        </span>
+                        <span>A Venado Partners company</span>
+                    </div>
+                </nav>
 
-      <!-- The primary action on this site, in the bar and in the drawer. -->
-      <a class="btn btn--foil btn--sm nav__cta" href="#invitation"><span>Add Us To Your Bid List</span></a>
+                <!-- Once the nav collapses, the bid CTA stays in the bar on its own. -->
+                <a class="bidbtn" href="#invitation" aria-label="Add us to your bid list"><span>Bid List</span></a>
 
-      <div class="nav__foot">
-        <span>Estimating &mdash; <span class="dn dn--light">[&nbsp;email@venadoinfrastructure.com&nbsp;]</span></span>
-        <span>A Venado Partners company</span>
-      </div>
-    </nav>
+                <button
+                    class="burger"
+                    id="burger"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="nav">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
 
-    <!-- Once the nav collapses, the bid CTA stays in the bar on its own. -->
-    <a class="bidbtn" href="#invitation" aria-label="Add us to your bid list"><span>Bid List</span></a>
+        <main id="main">
+            <!-- =============================== HERO =============================== -->
+            <section class="hero" id="top">
+                <div class="hero__media">
+                    <img
+                        src="img/hero-sitework.jpg"
+                        alt="An active commercial sitework package: excavators cutting a pad, an articulated dump truck placing fill, and graded subgrade running back to a building shell"
+                        width="2000"
+                        height="1182"
+                        fetchpriority="high"
+                        decoding="async" />
+                </div>
 
-    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
-      <span></span><span></span>
-    </button>
+                <!-- The sheet grid, laid over the photograph the way a drawing overlays a site -->
+                <div class="grid-bg grid-bg--dark hero__grid" aria-hidden="true"></div>
 
-  </div>
-</header>
+                <img
+                    class="antler hero__watermark"
+                    src="img/brand/venado-antler-logo.png"
+                    alt=""
+                    width="534"
+                    height="626"
+                    aria-hidden="true"
+                    decoding="async" />
 
-<main id="main">
+                <div class="hero__inner">
+                    <div class="hero__copy">
+                        <p class="eyebrow eyebrow--light reveal">Self-Performed Sitework</p>
 
-<!-- =============================== HERO =============================== -->
-<section class="hero" id="top">
+                        <!-- The positioning, set as a measured scope string. -->
+                        <p class="scope reveal" data-delay="1">
+                            <span>Dirt</span>
+                            <i>&mdash;</i>
+                            <span>Utilities</span>
+                            <i>&mdash;</i>
+                            <span>Concrete</span>
+                        </p>
 
-  <div class="hero__media">
-    <img src="img/hero-sitework.jpg" alt="An active commercial sitework package: excavators cutting a pad, an articulated dump truck placing fill, and graded subgrade running back to a building shell" width="2000" height="1182" fetchpriority="high" decoding="async">
-  </div>
+                        <h1 class="hero__title reveal" data-delay="2">
+                            We move what every project
+                            <em>starts with.</em>
+                        </h1>
 
-  <!-- The sheet grid, laid over the photograph the way a drawing overlays a site -->
-  <div class="grid-bg grid-bg--dark hero__grid" aria-hidden="true"></div>
+                        <p class="hero__lede reveal" data-delay="3">
+                            <strong>Own iron. Own crews.</strong>
+                            We move the dirt, lay the utilities and pour the concrete that everything else is built on
+                            &mdash; self-performed, and bid in quantities we stand behind.
+                        </p>
 
-  <img class="antler hero__watermark" src="img/brand/venado-antler-logo.png" alt="" width="534" height="626" aria-hidden="true" decoding="async">
+                        <div class="hero__actions reveal" data-delay="4">
+                            <a class="btn btn--foil" href="#invitation"><span>Add Us To Your Bid List</span></a>
+                            <a class="btn btn--ghost" href="#capabilities"><span>View Our Capabilities</span></a>
+                        </div>
+                    </div>
 
-  <div class="hero__inner">
-
-    <div class="hero__copy">
-      <p class="eyebrow eyebrow--light reveal">Self-Performed Sitework</p>
-
-      <!-- The positioning, set as a measured scope string. -->
-      <p class="scope reveal" data-delay="1">
-        <span>Dirt</span><i>&mdash;</i><span>Utilities</span><i>&mdash;</i><span>Concrete</span>
-      </p>
-
-      <h1 class="hero__title reveal" data-delay="2">We move what every project <em>starts with.</em></h1>
-
-      <p class="hero__lede reveal" data-delay="3">
-        <strong>Own iron. Own crews.</strong> We move the dirt, lay the utilities and pour the concrete
-        that everything else is built on &mdash; self-performed, and bid in quantities we stand behind.
-      </p>
-
-      <div class="hero__actions reveal" data-delay="4">
-        <a class="btn btn--foil" href="#invitation"><span>Add Us To Your Bid List</span></a>
-        <a class="btn btn--ghost" href="#capabilities"><span>View Our Capabilities</span></a>
-      </div>
-    </div>
-
-    <!-- The drawing-sheet title block, in the corner of the sheet where it
+                    <!-- The drawing-sheet title block, in the corner of the sheet where it
          belongs. Every value in it is unset. -->
-    <div class="tblock hero__tblock reveal" data-delay="5" aria-label="Sheet information">
-      <div class="tblock__cell">
-        <span class="tblock__k">Scope</span>
-        <span class="tblock__v">Dirt / Utilities /<br>Concrete</span>
-      </div>
-      <div class="tblock__cell">
-        <span class="tblock__k">Delivery</span>
-        <span class="tblock__v">Self-performed</span>
-      </div>
-      <div class="tblock__cell">
-        <span class="tblock__k">Market</span>
-        <span class="tblock__v"><span class="dn dn--light">[&nbsp;region&nbsp;]</span></span>
-      </div>
-      <div class="tblock__cell">
-        <span class="tblock__k">Prequal</span>
-        <span class="tblock__v">On request</span>
-      </div>
-    </div>
+                    <div class="tblock hero__tblock reveal" data-delay="5" aria-label="Sheet information">
+                        <div class="tblock__cell">
+                            <span class="tblock__k">Scope</span>
+                            <span class="tblock__v">
+                                Dirt / Utilities /
+                                <br />
+                                Concrete
+                            </span>
+                        </div>
+                        <div class="tblock__cell">
+                            <span class="tblock__k">Delivery</span>
+                            <span class="tblock__v">Self-performed</span>
+                        </div>
+                        <div class="tblock__cell">
+                            <span class="tblock__k">Market</span>
+                            <span class="tblock__v"><span class="dn dn--light">[&nbsp;region&nbsp;]</span></span>
+                        </div>
+                        <div class="tblock__cell">
+                            <span class="tblock__k">Prequal</span>
+                            <span class="tblock__v">On request</span>
+                        </div>
+                    </div>
+                </div>
 
-  </div>
+                <!-- Spec bar: the four things a buyer is qualifying, stated plainly. -->
+                <div class="spec">
+                    <div class="shell">
+                        <div class="spec__grid">
+                            <div class="spec__cell">
+                                <span class="spec__k">Own Iron</span>
+                                <span class="spec__v">Venado equipment on Venado jobs.</span>
+                            </div>
+                            <div class="spec__cell">
+                                <span class="spec__k">Own Crews</span>
+                                <span class="spec__v">Dirt, utilities and concrete run by our people.</span>
+                            </div>
+                            <div class="spec__cell">
+                                <span class="spec__k">Self-Performed</span>
+                                <span class="spec__v">The sitework package stays in one set of hands.</span>
+                            </div>
+                            <div class="spec__cell">
+                                <span class="spec__k">Quantities</span>
+                                <span class="spec__v">Numbers we stand behind, not numbers we hope for.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-  <!-- Spec bar: the four things a buyer is qualifying, stated plainly. -->
-  <div class="spec">
-    <div class="shell">
-      <div class="spec__grid">
-        <div class="spec__cell">
-          <span class="spec__k">Own Iron</span>
-          <span class="spec__v">Venado equipment on Venado jobs.</span>
-        </div>
-        <div class="spec__cell">
-          <span class="spec__k">Own Crews</span>
-          <span class="spec__v">Dirt, utilities and concrete run by our people.</span>
-        </div>
-        <div class="spec__cell">
-          <span class="spec__k">Self-Performed</span>
-          <span class="spec__v">The sitework package stays in one set of hands.</span>
-        </div>
-        <div class="spec__cell">
-          <span class="spec__k">Quantities</span>
-          <span class="spec__v">Numbers we stand behind, not numbers we hope for.</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</section>
-
-<!-- ============================ CAPABILITIES ============================
+            <!-- ============================ CAPABILITIES ============================
      The signature device: three strata in build sequence, threaded by one
      continuous rail. The rail is the argument — dirt, utilities and concrete
      are one self-performed package, not three subcontracts.
      The scope items under each number are exactly those named in the
      positioning brief. Nothing has been added.                            -->
-<section class="section strata" id="capabilities" aria-labelledby="cap-title">
-  <div class="shell">
+            <section class="section strata" id="capabilities" aria-labelledby="cap-title">
+                <div class="shell">
+                    <div class="strata__head">
+                        <div>
+                            <p class="eyebrow reveal">The three capabilities</p>
+                            <h2 class="h2 reveal" data-delay="1" id="cap-title">
+                                Dirt, then utilities,
+                                <br />
+                                then concrete.
+                            </h2>
+                        </div>
+                        <div class="reveal" data-delay="2">
+                            <p class="strata__note">
+                                Every project starts underground and works its way up. Venado Infrastructure
+                                <strong>self-performs all three courses</strong>
+                                &mdash; the same iron, the same crews and the same quantities carrying the package from
+                                first cut to final pour.
+                            </p>
+                        </div>
+                    </div>
 
-    <div class="strata__head">
-      <div>
-        <p class="eyebrow reveal">The three capabilities</p>
-        <h2 class="h2 reveal" data-delay="1" id="cap-title">Dirt, then utilities,<br>then concrete.</h2>
-      </div>
-      <div class="reveal" data-delay="2">
-        <p class="strata__note">
-          Every project starts underground and works its way up. Venado Infrastructure
-          <strong>self-performs all three courses</strong> &mdash; the same iron, the same crews and the same
-          quantities carrying the package from first cut to final pour.
-        </p>
-      </div>
-    </div>
+                    <!-- The station rule: chainage across the top of the three courses. -->
+                    <div class="ticks ticks--ink strata__ticks" aria-hidden="true">
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                    </div>
 
-    <!-- The station rule: chainage across the top of the three courses. -->
-    <div class="ticks ticks--ink strata__ticks" aria-hidden="true">
-      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-    </div>
+                    <div class="strata__list">
+                        <!-- 01 DIRT -->
+                        <article class="stratum">
+                            <div class="stratum__rail" aria-hidden="true">
+                                <span class="stratum__node"></span>
+                                <span class="stratum__n">01</span>
+                            </div>
 
-    <div class="strata__list">
+                            <div class="stratum__body">
+                                <p class="stratum__k">Earthwork</p>
+                                <h3 class="stratum__t">Dirt</h3>
+                                <p class="stratum__p">
+                                    The first thing on site and the thing every later trade inherits. We cut, move and
+                                    place the material, then hand over a pad that holds the grades it was given.
+                                </p>
 
-      <!-- 01 DIRT -->
-      <article class="stratum">
-        <div class="stratum__rail" aria-hidden="true">
-          <span class="stratum__node"></span>
-          <span class="stratum__n">01</span>
-        </div>
+                                <ul class="stratum__scope">
+                                    <li>Mass excavation</li>
+                                    <li>Grading</li>
+                                    <li>Pads</li>
+                                    <li>Site balance</li>
+                                </ul>
 
-        <div class="stratum__body">
-          <p class="stratum__k">Earthwork</p>
-          <h3 class="stratum__t">Dirt</h3>
-          <p class="stratum__p">
-            The first thing on site and the thing every later trade inherits. We cut, move
-            and place the material, then hand over a pad that holds the grades it was given.
-          </p>
+                                <div class="stratum__meas">
+                                    <div class="stratum__units">
+                                        <span class="unit">CY</span>
+                                        <span class="unit">SF</span>
+                                        <span class="unit">Cut / Fill</span>
+                                    </div>
+                                    <div class="dim dim--ink" aria-hidden="true">
+                                        <span class="dim__end"></span>
+                                        <span class="dim__run"></span>
+                                        <span class="dim__txt">Quantities on request</span>
+                                        <span class="dim__run"></span>
+                                        <span class="dim__end"></span>
+                                    </div>
+                                </div>
+                            </div>
 
-          <ul class="stratum__scope">
-            <li>Mass excavation</li>
-            <li>Grading</li>
-            <li>Pads</li>
-            <li>Site balance</li>
-          </ul>
+                            <div class="stratum__media">
+                                <img
+                                    src="img/cap/cap-01-dirt.jpg"
+                                    alt="A motor grader cutting subgrade on an open site, blade down and windrow running off the mouldboard"
+                                    width="1600"
+                                    height="1200"
+                                    loading="lazy"
+                                    decoding="async" />
+                                <p class="annot annot--light stratum__frame">01 &mdash; Grading operation</p>
+                            </div>
+                        </article>
 
-          <div class="stratum__meas">
-            <div class="stratum__units">
-              <span class="unit">CY</span><span class="unit">SF</span><span class="unit">Cut / Fill</span>
-            </div>
-            <div class="dim dim--ink" aria-hidden="true">
-              <span class="dim__end"></span><span class="dim__run"></span>
-              <span class="dim__txt">Quantities on request</span>
-              <span class="dim__run"></span><span class="dim__end"></span>
-            </div>
-          </div>
-        </div>
+                        <!-- 02 UTILITIES -->
+                        <article class="stratum">
+                            <div class="stratum__rail" aria-hidden="true">
+                                <span class="stratum__node"></span>
+                                <span class="stratum__n">02</span>
+                            </div>
 
-        <div class="stratum__media">
-          <img src="img/cap/cap-01-dirt.jpg" alt="A motor grader cutting subgrade on an open site, blade down and windrow running off the mouldboard" width="1600" height="1200" loading="lazy" decoding="async">
-          <p class="annot annot--light stratum__frame">01 &mdash; Grading operation</p>
-        </div>
-      </article>
+                            <div class="stratum__body">
+                                <p class="stratum__k">Wet Utilities</p>
+                                <h3 class="stratum__t">Utilities</h3>
+                                <p class="stratum__p">
+                                    Everything that goes in the ground before it is closed up. Trench, bed, lay,
+                                    structure and tie in &mdash; the work nobody sees again once the pour goes down.
+                                </p>
 
-      <!-- 02 UTILITIES -->
-      <article class="stratum">
-        <div class="stratum__rail" aria-hidden="true">
-          <span class="stratum__node"></span>
-          <span class="stratum__n">02</span>
-        </div>
+                                <ul class="stratum__scope">
+                                    <li>Water</li>
+                                    <li>Sanitary sewer</li>
+                                    <li>Storm drainage</li>
+                                    <li>Structures</li>
+                                    <li>Tie-ins</li>
+                                </ul>
 
-        <div class="stratum__body">
-          <p class="stratum__k">Wet Utilities</p>
-          <h3 class="stratum__t">Utilities</h3>
-          <p class="stratum__p">
-            Everything that goes in the ground before it is closed up. Trench, bed, lay,
-            structure and tie in &mdash; the work nobody sees again once the pour goes down.
-          </p>
+                                <div class="stratum__meas">
+                                    <div class="stratum__units">
+                                        <span class="unit">LF</span>
+                                        <span class="unit">EA</span>
+                                        <span class="unit">Depth</span>
+                                        <span class="unit">Invert</span>
+                                    </div>
+                                    <div class="dim dim--ink" aria-hidden="true">
+                                        <span class="dim__end"></span>
+                                        <span class="dim__run"></span>
+                                        <span class="dim__txt">Quantities on request</span>
+                                        <span class="dim__run"></span>
+                                        <span class="dim__end"></span>
+                                    </div>
+                                </div>
+                            </div>
 
-          <ul class="stratum__scope">
-            <li>Water</li>
-            <li>Sanitary sewer</li>
-            <li>Storm drainage</li>
-            <li>Structures</li>
-            <li>Tie-ins</li>
-          </ul>
+                            <div class="stratum__media">
+                                <img
+                                    src="img/cap/cap-02-utilities.jpg"
+                                    alt="An open utility trench in a city street with crew working the line and an excavator holding the cut"
+                                    width="1600"
+                                    height="1200"
+                                    loading="lazy"
+                                    decoding="async" />
+                                <p class="annot annot--light stratum__frame">02 &mdash; Utility installation</p>
+                            </div>
+                        </article>
 
-          <div class="stratum__meas">
-            <div class="stratum__units">
-              <span class="unit">LF</span><span class="unit">EA</span><span class="unit">Depth</span><span class="unit">Invert</span>
-            </div>
-            <div class="dim dim--ink" aria-hidden="true">
-              <span class="dim__end"></span><span class="dim__run"></span>
-              <span class="dim__txt">Quantities on request</span>
-              <span class="dim__run"></span><span class="dim__end"></span>
-            </div>
-          </div>
-        </div>
+                        <!-- 03 CONCRETE -->
+                        <article class="stratum">
+                            <div class="stratum__rail" aria-hidden="true">
+                                <span class="stratum__node"></span>
+                                <span class="stratum__n">03</span>
+                            </div>
 
-        <div class="stratum__media">
-          <img src="img/cap/cap-02-utilities.jpg" alt="An open utility trench in a city street with crew working the line and an excavator holding the cut" width="1600" height="1200" loading="lazy" decoding="async">
-          <p class="annot annot--light stratum__frame">02 &mdash; Utility installation</p>
-        </div>
-      </article>
+                            <div class="stratum__body">
+                                <p class="stratum__k">Site Concrete</p>
+                                <h3 class="stratum__t">Concrete</h3>
+                                <p class="stratum__p">
+                                    The surface the site is finally judged on. Formed, placed and finished by the same
+                                    outfit that set the grades it sits on, so the elevations still agree.
+                                </p>
 
-      <!-- 03 CONCRETE -->
-      <article class="stratum">
-        <div class="stratum__rail" aria-hidden="true">
-          <span class="stratum__node"></span>
-          <span class="stratum__n">03</span>
-        </div>
+                                <ul class="stratum__scope">
+                                    <li>Paving</li>
+                                    <li>Curb and gutter</li>
+                                    <li>Flatwork</li>
+                                    <li>Site structural</li>
+                                </ul>
 
-        <div class="stratum__body">
-          <p class="stratum__k">Site Concrete</p>
-          <h3 class="stratum__t">Concrete</h3>
-          <p class="stratum__p">
-            The surface the site is finally judged on. Formed, placed and finished by the
-            same outfit that set the grades it sits on, so the elevations still agree.
-          </p>
+                                <div class="stratum__meas">
+                                    <div class="stratum__units">
+                                        <span class="unit">SF</span>
+                                        <span class="unit">LF</span>
+                                        <span class="unit">CY</span>
+                                        <span class="unit">Thickness</span>
+                                    </div>
+                                    <div class="dim dim--ink" aria-hidden="true">
+                                        <span class="dim__end"></span>
+                                        <span class="dim__run"></span>
+                                        <span class="dim__txt">Quantities on request</span>
+                                        <span class="dim__run"></span>
+                                        <span class="dim__end"></span>
+                                    </div>
+                                </div>
+                            </div>
 
-          <ul class="stratum__scope">
-            <li>Paving</li>
-            <li>Curb and gutter</li>
-            <li>Flatwork</li>
-            <li>Site structural</li>
-          </ul>
+                            <div class="stratum__media">
+                                <img
+                                    src="img/cap/cap-03-concrete.jpg"
+                                    alt="A concrete crew screeding and floating a freshly placed slab over reinforcing steel"
+                                    width="1600"
+                                    height="1200"
+                                    loading="lazy"
+                                    decoding="async" />
+                                <p class="annot annot--light stratum__frame">03 &mdash; Concrete placement</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
 
-          <div class="stratum__meas">
-            <div class="stratum__units">
-              <span class="unit">SF</span><span class="unit">LF</span><span class="unit">CY</span><span class="unit">Thickness</span>
-            </div>
-            <div class="dim dim--ink" aria-hidden="true">
-              <span class="dim__end"></span><span class="dim__run"></span>
-              <span class="dim__txt">Quantities on request</span>
-              <span class="dim__run"></span><span class="dim__end"></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="stratum__media">
-          <img src="img/cap/cap-03-concrete.jpg" alt="A concrete crew screeding and floating a freshly placed slab over reinforcing steel" width="1600" height="1200" loading="lazy" decoding="async">
-          <p class="annot annot--light stratum__frame">03 &mdash; Concrete placement</p>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============================= QUANTITIES =============================
+            <!-- ============================= QUANTITIES =============================
      The proof block. It builds the visual system for speaking in quantities
      without inventing one. The units and field names are real; every value
      slot is openly unset and marked. An estimator should read this as
      "they measure work properly and they will give me the numbers".      -->
-<section class="section qty band--black" id="quantities" aria-labelledby="qty-title">
-  <div class="grid-bg grid-bg--dark" aria-hidden="true"></div>
-  <div class="shell qty__inner">
+            <section class="section qty band--black" id="quantities" aria-labelledby="qty-title">
+                <div class="grid-bg grid-bg--dark" aria-hidden="true"></div>
+                <div class="shell qty__inner">
+                    <div class="qty__head">
+                        <div>
+                            <p class="eyebrow eyebrow--light reveal">Proof</p>
+                            <h2 class="h2 h2--light reveal" data-delay="1" id="qty-title">
+                                Quantities we
+                                <br />
+                                stand behind.
+                            </h2>
+                        </div>
+                        <div class="reveal" data-delay="2">
+                            <p class="qty__note">
+                                A sitework bid is a set of numbers somebody has to own.
+                                <strong>We price the work we intend to perform, in the units it is measured in</strong>
+                                , and we put our name against the take-off. Ask and the numbers come with the package.
+                            </p>
+                        </div>
+                    </div>
 
-    <div class="qty__head">
-      <div>
-        <p class="eyebrow eyebrow--light reveal">Proof</p>
-        <h2 class="h2 h2--light reveal" data-delay="1" id="qty-title">Quantities we<br>stand behind.</h2>
-      </div>
-      <div class="reveal" data-delay="2">
-        <p class="qty__note">
-          A sitework bid is a set of numbers somebody has to own. <strong>We price the work we
-          intend to perform, in the units it is measured in</strong>, and we put our name against
-          the take-off. Ask and the numbers come with the package.
-        </p>
-      </div>
-    </div>
+                    <!-- The board. Six measured fields. No value is asserted anywhere. -->
+                    <div class="qty__board reveal" data-delay="1">
+                        <div class="qty__cell">
+                            <div class="qty__top">
+                                <span class="qty__k">Earthwork moved</span>
+                                <span class="unit unit--light">CY</span>
+                            </div>
+                            <div class="qty__slot">
+                                <span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span>
+                            </div>
+                            <p class="qty__desc">Cubic yards of material excavated, hauled and placed.</p>
+                        </div>
 
-    <!-- The board. Six measured fields. No value is asserted anywhere. -->
-    <div class="qty__board reveal" data-delay="1">
+                        <div class="qty__cell">
+                            <div class="qty__top">
+                                <span class="qty__k">Utilities installed</span>
+                                <span class="unit unit--light">LF</span>
+                            </div>
+                            <div class="qty__slot">
+                                <span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span>
+                            </div>
+                            <p class="qty__desc">Linear feet of water, sanitary and storm line in the ground.</p>
+                        </div>
 
-      <div class="qty__cell">
-        <div class="qty__top">
-          <span class="qty__k">Earthwork moved</span>
-          <span class="unit unit--light">CY</span>
-        </div>
-        <div class="qty__slot"><span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span></div>
-        <p class="qty__desc">Cubic yards of material excavated, hauled and placed.</p>
-      </div>
+                        <div class="qty__cell">
+                            <div class="qty__top">
+                                <span class="qty__k">Concrete placed</span>
+                                <span class="unit unit--light">SF / CY</span>
+                            </div>
+                            <div class="qty__slot">
+                                <span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span>
+                            </div>
+                            <p class="qty__desc">Paving, flatwork and site structural, measured as placed.</p>
+                        </div>
 
-      <div class="qty__cell">
-        <div class="qty__top">
-          <span class="qty__k">Utilities installed</span>
-          <span class="unit unit--light">LF</span>
-        </div>
-        <div class="qty__slot"><span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span></div>
-        <p class="qty__desc">Linear feet of water, sanitary and storm line in the ground.</p>
-      </div>
+                        <div class="qty__cell">
+                            <div class="qty__top">
+                                <span class="qty__k">Curb and gutter</span>
+                                <span class="unit unit--light">LF</span>
+                            </div>
+                            <div class="qty__slot">
+                                <span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span>
+                            </div>
+                            <p class="qty__desc">Linear feet of formed and poured curb line.</p>
+                        </div>
 
-      <div class="qty__cell">
-        <div class="qty__top">
-          <span class="qty__k">Concrete placed</span>
-          <span class="unit unit--light">SF / CY</span>
-        </div>
-        <div class="qty__slot"><span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span></div>
-        <p class="qty__desc">Paving, flatwork and site structural, measured as placed.</p>
-      </div>
+                        <div class="qty__cell">
+                            <div class="qty__top">
+                                <span class="qty__k">Aggregate and base</span>
+                                <span class="unit unit--light">Tons</span>
+                            </div>
+                            <div class="qty__slot">
+                                <span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span>
+                            </div>
+                            <p class="qty__desc">Imported material by weight, placed and compacted.</p>
+                        </div>
 
-      <div class="qty__cell">
-        <div class="qty__top">
-          <span class="qty__k">Curb and gutter</span>
-          <span class="unit unit--light">LF</span>
-        </div>
-        <div class="qty__slot"><span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span></div>
-        <p class="qty__desc">Linear feet of formed and poured curb line.</p>
-      </div>
+                        <div class="qty__cell">
+                            <div class="qty__top">
+                                <span class="qty__k">Typical project size</span>
+                                <span class="unit unit--light">Acres / $</span>
+                            </div>
+                            <div class="qty__slot">
+                                <span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span>
+                            </div>
+                            <p class="qty__desc">The band of work Venado is set up to carry comfortably.</p>
+                        </div>
+                    </div>
 
-      <div class="qty__cell">
-        <div class="qty__top">
-          <span class="qty__k">Aggregate and base</span>
-          <span class="unit unit--light">Tons</span>
-        </div>
-        <div class="qty__slot"><span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span></div>
-        <p class="qty__desc">Imported material by weight, placed and compacted.</p>
-      </div>
+                    <figure class="qty__media reveal" data-delay="2">
+                        <img
+                            src="img/quantities-aerial.jpg"
+                            alt="A graded corridor photographed straight down, showing track marks across cut subgrade and a completed box structure at the road crossing"
+                            width="1800"
+                            height="1013"
+                            loading="lazy"
+                            decoding="async" />
+                        <figcaption class="qty__cap">
+                            <span class="annot annot--light">Plan view &mdash; graded corridor and structure</span>
+                            <span class="annot annot--light">
+                                Scale
+                                <span class="dn dn--light">[&nbsp;n.t.s.&nbsp;]</span>
+                            </span>
+                        </figcaption>
+                    </figure>
 
-      <div class="qty__cell">
-        <div class="qty__top">
-          <span class="qty__k">Typical project size</span>
-          <span class="unit unit--light">Acres / $</span>
-        </div>
-        <div class="qty__slot"><span class="dn dn--light">[&nbsp;value not supplied&nbsp;]</span></div>
-        <p class="qty__desc">The band of work Venado is set up to carry comfortably.</p>
-      </div>
+                    <div class="close__dim" style="margin-top: clamp(30px, 3.4vw, 44px)">
+                        <div class="dim dim--light" aria-hidden="true">
+                            <span class="dim__end"></span>
+                            <span class="dim__run"></span>
+                            <span class="dim__txt">Take-off available with the qualification package</span>
+                            <span class="dim__run"></span>
+                            <span class="dim__end"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    </div>
-
-    <figure class="qty__media reveal" data-delay="2">
-      <img src="img/quantities-aerial.jpg" alt="A graded corridor photographed straight down, showing track marks across cut subgrade and a completed box structure at the road crossing" width="1800" height="1013" loading="lazy" decoding="async">
-      <figcaption class="qty__cap">
-        <span class="annot annot--light">Plan view &mdash; graded corridor and structure</span>
-        <span class="annot annot--light">Scale <span class="dn dn--light">[&nbsp;n.t.s.&nbsp;]</span></span>
-      </figcaption>
-    </figure>
-
-    <div class="close__dim" style="margin-top:clamp(30px,3.4vw,44px)">
-      <div class="dim dim--light" aria-hidden="true">
-        <span class="dim__end"></span><span class="dim__run"></span>
-        <span class="dim__txt">Take-off available with the qualification package</span>
-        <span class="dim__run"></span><span class="dim__end"></span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ======================= EQUIPMENT & CAPABILITIES =====================
+            <!-- ======================= EQUIPMENT & CAPABILITIES =====================
      The estimator's resource centre, laid out like a prequal packet rather
      than a marketing block. Three things a buyer needs to qualify Venado:
      the equipment schedule, the typical project size, and the cut sheet.
      All three are currently unset and say so.                            -->
-<section class="section eq" id="equipment" aria-labelledby="eq-title">
-  <div class="shell eq__inner">
+            <section class="section eq" id="equipment" aria-labelledby="eq-title">
+                <div class="shell eq__inner">
+                    <div class="eq__head">
+                        <div>
+                            <p class="eyebrow reveal">Qualification</p>
+                            <h2 class="h2 reveal" data-delay="1" id="eq-title">
+                                Equipment &amp;
+                                <br />
+                                capabilities.
+                            </h2>
+                        </div>
+                        <div class="reveal" data-delay="2">
+                            <p class="eq__note">
+                                Everything you need to qualify us, in one place.
+                                <strong>Own iron means the schedule below is ours</strong>
+                                , not a rental list assembled per job. Ask for the package and it comes back as a single
+                                document.
+                            </p>
+                        </div>
+                    </div>
 
-    <div class="eq__head">
-      <div>
-        <p class="eyebrow reveal">Qualification</p>
-        <h2 class="h2 reveal" data-delay="1" id="eq-title">Equipment &amp;<br>capabilities.</h2>
-      </div>
-      <div class="reveal" data-delay="2">
-        <p class="eq__note">
-          Everything you need to qualify us, in one place. <strong>Own iron means the schedule below
-          is ours</strong>, not a rental list assembled per job. Ask for the package and it comes back
-          as a single document.
-        </p>
-      </div>
-    </div>
+                    <div class="eq__grid">
+                        <!-- The equipment schedule, with its columns headed and rows unset. -->
+                        <div class="sheet reveal">
+                            <div class="sheet__head">
+                                <h3 class="sheet__ttl">Equipment schedule</h3>
+                                <span class="label">Owned fleet</span>
+                            </div>
+                            <div class="sheet__body">
+                                <table class="sched">
+                                    <caption class="sr">
+                                        Venado Infrastructure owned equipment by class. All counts and models are
+                                        pending client data.
+                                    </caption>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Class</th>
+                                            <th scope="col">Detail</th>
+                                            <th scope="col">Count</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                <span class="sched__cls">Excavation</span>
+                                                <span class="sched__sub">Mass excavation and trenching</span>
+                                            </td>
+                                            <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
+                                            <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <span class="sched__cls">Grading</span>
+                                                <span class="sched__sub">Pads, subgrade and site balance</span>
+                                            </td>
+                                            <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
+                                            <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <span class="sched__cls">Hauling</span>
+                                                <span class="sched__sub">Material movement on and off site</span>
+                                            </td>
+                                            <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
+                                            <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <span class="sched__cls">Compaction</span>
+                                                <span class="sched__sub">Subgrade and base</span>
+                                            </td>
+                                            <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
+                                            <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <span class="sched__cls">Concrete</span>
+                                                <span class="sched__sub">Paving, curb and flatwork</span>
+                                            </td>
+                                            <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
+                                            <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <span class="sched__cls">Support</span>
+                                                <span class="sched__sub">Survey, layout and field</span>
+                                            </td>
+                                            <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
+                                            <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
 
-    <div class="eq__grid">
+                        <div class="eq__side">
+                            <!-- Typical project size -->
+                            <div class="sheet reveal" data-delay="1">
+                                <div class="sheet__head">
+                                    <h3 class="sheet__ttl">Typical project size</h3>
+                                    <span class="label">Range</span>
+                                </div>
+                                <div class="sheet__body">
+                                    <div class="rec__dl" style="margin-top: 0">
+                                        <div class="rec__row">
+                                            <dt>Site area</dt>
+                                            <dd><span class="dn">[&nbsp;acres&nbsp;]</span></dd>
+                                        </div>
+                                        <div class="rec__row">
+                                            <dt>Contract value</dt>
+                                            <dd><span class="dn">[&nbsp;range&nbsp;]</span></dd>
+                                        </div>
+                                        <div class="rec__row">
+                                            <dt>Duration</dt>
+                                            <dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd>
+                                        </div>
+                                        <div class="rec__row">
+                                            <dt>Market</dt>
+                                            <dd><span class="dn">[&nbsp;region served&nbsp;]</span></dd>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-      <!-- The equipment schedule, with its columns headed and rows unset. -->
-      <div class="sheet reveal">
-        <div class="sheet__head">
-          <h3 class="sheet__ttl">Equipment schedule</h3>
-          <span class="label">Owned fleet</span>
-        </div>
-        <div class="sheet__body">
-          <table class="sched">
-            <caption class="sr">Venado Infrastructure owned equipment by class. All counts and models are pending client data.</caption>
-            <thead>
-              <tr><th scope="col">Class</th><th scope="col">Detail</th><th scope="col">Count</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><span class="sched__cls">Excavation</span><span class="sched__sub">Mass excavation and trenching</span></td>
-                <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
-                <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
-              </tr>
-              <tr>
-                <td><span class="sched__cls">Grading</span><span class="sched__sub">Pads, subgrade and site balance</span></td>
-                <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
-                <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
-              </tr>
-              <tr>
-                <td><span class="sched__cls">Hauling</span><span class="sched__sub">Material movement on and off site</span></td>
-                <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
-                <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
-              </tr>
-              <tr>
-                <td><span class="sched__cls">Compaction</span><span class="sched__sub">Subgrade and base</span></td>
-                <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
-                <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
-              </tr>
-              <tr>
-                <td><span class="sched__cls">Concrete</span><span class="sched__sub">Paving, curb and flatwork</span></td>
-                <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
-                <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
-              </tr>
-              <tr>
-                <td><span class="sched__cls">Support</span><span class="sched__sub">Survey, layout and field</span></td>
-                <td><span class="dn">[&nbsp;makes / models&nbsp;]</span></td>
-                <td><span class="dn">[&nbsp;qty&nbsp;]</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+                            <!-- The cut sheet. No file exists yet, so no download is offered. -->
+                            <div class="sheet reveal" data-delay="2">
+                                <div class="sheet__head">
+                                    <h3 class="sheet__ttl">Capabilities cut sheet</h3>
+                                    <span class="label">PDF</span>
+                                </div>
+                                <div class="sheet__body">
+                                    <div class="cutsheet">
+                                        <div class="cutsheet__plate">
+                                            <svg class="cutsheet__ico" viewBox="0 0 24 30" aria-hidden="true">
+                                                <use href="#i-doc"></use>
+                                            </svg>
+                                            <div class="cutsheet__meta">
+                                                <p class="cutsheet__file">venado-infrastructure-capabilities.pdf</p>
+                                                <span class="cutsheet__state dn">
+                                                    [&nbsp;file not yet supplied&nbsp;]
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <p class="qty__desc" style="color: var(--ink-soft)">
+                                            Scope, equipment, typical project size and project experience in one
+                                            document. Request it and we will send the current version.
+                                        </p>
+                                        <a class="btn btn--outline btn--full btn--sm" href="#invitation">
+                                            <span>Request The Cut Sheet</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-      <div class="eq__side">
+                    <figure class="eq__strip reveal" data-delay="1">
+                        <img
+                            src="img/equipment-fleet.jpg"
+                            alt="A line of owned earthmoving equipment staged along the edge of a graded site"
+                            width="2000"
+                            height="800"
+                            loading="lazy"
+                            decoding="async" />
+                        <figcaption class="annot annot--light eq__stripcap">
+                            Fleet staged on site &mdash; owned iron
+                        </figcaption>
+                    </figure>
 
-        <!-- Typical project size -->
-        <div class="sheet reveal" data-delay="1">
-          <div class="sheet__head">
-            <h3 class="sheet__ttl">Typical project size</h3>
-            <span class="label">Range</span>
-          </div>
-          <div class="sheet__body">
-            <div class="rec__dl" style="margin-top:0">
-              <div class="rec__row"><dt>Site area</dt><dd><span class="dn">[&nbsp;acres&nbsp;]</span></dd></div>
-              <div class="rec__row"><dt>Contract value</dt><dd><span class="dn">[&nbsp;range&nbsp;]</span></dd></div>
-              <div class="rec__row"><dt>Duration</dt><dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd></div>
-              <div class="rec__row"><dt>Market</dt><dd><span class="dn">[&nbsp;region served&nbsp;]</span></dd></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- The cut sheet. No file exists yet, so no download is offered. -->
-        <div class="sheet reveal" data-delay="2">
-          <div class="sheet__head">
-            <h3 class="sheet__ttl">Capabilities cut sheet</h3>
-            <span class="label">PDF</span>
-          </div>
-          <div class="sheet__body">
-            <div class="cutsheet">
-              <div class="cutsheet__plate">
-                <svg class="cutsheet__ico" viewBox="0 0 24 30" aria-hidden="true"><use href="#i-doc"></use></svg>
-                <div class="cutsheet__meta">
-                  <p class="cutsheet__file">venado-infrastructure-capabilities.pdf</p>
-                  <span class="cutsheet__state dn">[&nbsp;file not yet supplied&nbsp;]</span>
+                    <div style="margin-top: clamp(30px, 3.4vw, 44px)">
+                        <div class="dim dim--ink" aria-hidden="true">
+                            <span class="dim__end"></span>
+                            <span class="dim__run"></span>
+                            <span class="dim__txt">Full qualification package on request</span>
+                            <span class="dim__run"></span>
+                            <span class="dim__end"></span>
+                        </div>
+                    </div>
                 </div>
-              </div>
-              <p class="qty__desc" style="color:var(--ink-soft)">
-                Scope, equipment, typical project size and project experience in one
-                document. Request it and we will send the current version.
-              </p>
-              <a class="btn btn--outline btn--full btn--sm" href="#invitation"><span>Request The Cut Sheet</span></a>
-            </div>
-          </div>
-        </div>
+            </section>
 
-      </div>
-    </div>
-
-    <figure class="eq__strip reveal" data-delay="1">
-      <img src="img/equipment-fleet.jpg" alt="A line of owned earthmoving equipment staged along the edge of a graded site" width="2000" height="800" loading="lazy" decoding="async">
-      <figcaption class="annot annot--light eq__stripcap">Fleet staged on site &mdash; owned iron</figcaption>
-    </figure>
-
-    <div style="margin-top:clamp(30px,3.4vw,44px)">
-      <div class="dim dim--ink" aria-hidden="true">
-        <span class="dim__end"></span><span class="dim__run"></span>
-        <span class="dim__txt">Full qualification package on request</span>
-        <span class="dim__run"></span><span class="dim__end"></span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============================== PROJECTS ==============================
+            <!-- ============================== PROJECTS ==============================
      Not a portfolio. A record sheet. Each entry leads with what was actually
      performed and in what units, because that is what an estimator reads
      for. Names, scopes, quantities and sizes are all pending client data. -->
-<section class="section proj" id="projects" aria-labelledby="proj-title">
-  <div class="shell">
+            <section class="section proj" id="projects" aria-labelledby="proj-title">
+                <div class="shell">
+                    <div class="proj__head">
+                        <div>
+                            <p class="eyebrow reveal">Project record</p>
+                            <h2 class="h2 reveal" data-delay="1" id="proj-title">
+                                What we actually
+                                <br />
+                                performed.
+                            </h2>
+                        </div>
+                        <div class="reveal" data-delay="2">
+                            <p class="proj__note">
+                                Read these the way you would read a reference sheet: scope, quantity, units, and which
+                                of the three courses Venado carried. Photographs are here to show the work, not to sell
+                                the finished building.
+                            </p>
+                        </div>
+                    </div>
 
-    <div class="proj__head">
-      <div>
-        <p class="eyebrow reveal">Project record</p>
-        <h2 class="h2 reveal" data-delay="1" id="proj-title">What we actually<br>performed.</h2>
-      </div>
-      <div class="reveal" data-delay="2">
-        <p class="proj__note">
-          Read these the way you would read a reference sheet: scope, quantity, units, and
-          which of the three courses Venado carried. Photographs are here to show the work,
-          not to sell the finished building.
-        </p>
-      </div>
-    </div>
+                    <div class="proj__list">
+                        <article class="rec reveal">
+                            <div class="rec__media">
+                                <img
+                                    src="img/proj/proj-01.jpg"
+                                    alt="Mass excavation seen from above, articulated haulers loading in a cut with excavators working the face"
+                                    width="1400"
+                                    height="1050"
+                                    loading="lazy"
+                                    decoding="async" />
+                                <p class="rec__no">Project 01</p>
+                            </div>
+                            <div class="rec__body">
+                                <h3 class="rec__name"><span class="dn">[&nbsp;project name&nbsp;]</span></h3>
+                                <dl class="rec__dl">
+                                    <div class="rec__row">
+                                        <dt>Scope</dt>
+                                        <dd><span class="dn">[&nbsp;scope of work&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Quantity</dt>
+                                        <dd><span class="dn">[&nbsp;quantity&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Units</dt>
+                                        <dd><span class="dn">[&nbsp;CY / LF / SF / tons&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Project size</dt>
+                                        <dd><span class="dn">[&nbsp;acres / value&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Duration</dt>
+                                        <dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd>
+                                    </div>
+                                </dl>
+                                <p class="label" style="margin-top: 22px">Work performed</p>
+                                <div class="rec__work">
+                                    <span>Dirt</span>
+                                    <span>Utilities</span>
+                                    <span>Concrete</span>
+                                </div>
+                            </div>
+                        </article>
 
-    <div class="proj__list">
+                        <article class="rec reveal">
+                            <div class="rec__media">
+                                <img
+                                    src="img/proj/proj-02.jpg"
+                                    alt="A building pad excavation photographed straight down, footing lines cut into sand with spoil stockpiled around the perimeter"
+                                    width="1400"
+                                    height="1050"
+                                    loading="lazy"
+                                    decoding="async" />
+                                <p class="rec__no">Project 02</p>
+                            </div>
+                            <div class="rec__body">
+                                <h3 class="rec__name"><span class="dn">[&nbsp;project name&nbsp;]</span></h3>
+                                <dl class="rec__dl">
+                                    <div class="rec__row">
+                                        <dt>Scope</dt>
+                                        <dd><span class="dn">[&nbsp;scope of work&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Quantity</dt>
+                                        <dd><span class="dn">[&nbsp;quantity&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Units</dt>
+                                        <dd><span class="dn">[&nbsp;CY / LF / SF / tons&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Project size</dt>
+                                        <dd><span class="dn">[&nbsp;acres / value&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Duration</dt>
+                                        <dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd>
+                                    </div>
+                                </dl>
+                                <p class="label" style="margin-top: 22px">Work performed</p>
+                                <div class="rec__work">
+                                    <span>Dirt</span>
+                                    <span>Utilities</span>
+                                </div>
+                            </div>
+                        </article>
 
-      <article class="rec reveal">
-        <div class="rec__media">
-          <img src="img/proj/proj-01.jpg" alt="Mass excavation seen from above, articulated haulers loading in a cut with excavators working the face" width="1400" height="1050" loading="lazy" decoding="async">
-          <p class="rec__no">Project 01</p>
-        </div>
-        <div class="rec__body">
-          <h3 class="rec__name"><span class="dn">[&nbsp;project name&nbsp;]</span></h3>
-          <dl class="rec__dl">
-            <div class="rec__row"><dt>Scope</dt><dd><span class="dn">[&nbsp;scope of work&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Quantity</dt><dd><span class="dn">[&nbsp;quantity&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Units</dt><dd><span class="dn">[&nbsp;CY / LF / SF / tons&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Project size</dt><dd><span class="dn">[&nbsp;acres / value&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Duration</dt><dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd></div>
-          </dl>
-          <p class="label" style="margin-top:22px">Work performed</p>
-          <div class="rec__work">
-            <span>Dirt</span><span>Utilities</span><span>Concrete</span>
-          </div>
-        </div>
-      </article>
+                        <article class="rec reveal">
+                            <div class="rec__media">
+                                <img
+                                    src="img/proj/proj-03.jpg"
+                                    alt="A night paving operation under lights, paver and crew working a fresh mat across an airside apron"
+                                    width="1600"
+                                    height="1200"
+                                    loading="lazy"
+                                    decoding="async" />
+                                <p class="rec__no">Project 03</p>
+                            </div>
+                            <div class="rec__body">
+                                <h3 class="rec__name"><span class="dn">[&nbsp;project name&nbsp;]</span></h3>
+                                <dl class="rec__dl">
+                                    <div class="rec__row">
+                                        <dt>Scope</dt>
+                                        <dd><span class="dn">[&nbsp;scope of work&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Quantity</dt>
+                                        <dd><span class="dn">[&nbsp;quantity&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Units</dt>
+                                        <dd><span class="dn">[&nbsp;CY / LF / SF / tons&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Project size</dt>
+                                        <dd><span class="dn">[&nbsp;acres / value&nbsp;]</span></dd>
+                                    </div>
+                                    <div class="rec__row">
+                                        <dt>Duration</dt>
+                                        <dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd>
+                                    </div>
+                                </dl>
+                                <p class="label" style="margin-top: 22px">Work performed</p>
+                                <div class="rec__work">
+                                    <span>Dirt</span>
+                                    <span>Concrete</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
 
-      <article class="rec reveal">
-        <div class="rec__media">
-          <img src="img/proj/proj-02.jpg" alt="A building pad excavation photographed straight down, footing lines cut into sand with spoil stockpiled around the perimeter" width="1400" height="1050" loading="lazy" decoding="async">
-          <p class="rec__no">Project 02</p>
-        </div>
-        <div class="rec__body">
-          <h3 class="rec__name"><span class="dn">[&nbsp;project name&nbsp;]</span></h3>
-          <dl class="rec__dl">
-            <div class="rec__row"><dt>Scope</dt><dd><span class="dn">[&nbsp;scope of work&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Quantity</dt><dd><span class="dn">[&nbsp;quantity&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Units</dt><dd><span class="dn">[&nbsp;CY / LF / SF / tons&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Project size</dt><dd><span class="dn">[&nbsp;acres / value&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Duration</dt><dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd></div>
-          </dl>
-          <p class="label" style="margin-top:22px">Work performed</p>
-          <div class="rec__work">
-            <span>Dirt</span><span>Utilities</span>
-          </div>
-        </div>
-      </article>
+                    <div style="margin-top: clamp(30px, 3.4vw, 44px)">
+                        <div class="dim dim--ink" aria-hidden="true">
+                            <span class="dim__end"></span>
+                            <span class="dim__run"></span>
+                            <span class="dim__txt">Additional references available on request</span>
+                            <span class="dim__run"></span>
+                            <span class="dim__end"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-      <article class="rec reveal">
-        <div class="rec__media">
-          <img src="img/proj/proj-03.jpg" alt="A night paving operation under lights, paver and crew working a fresh mat across an airside apron" width="1600" height="1200" loading="lazy" decoding="async">
-          <p class="rec__no">Project 03</p>
-        </div>
-        <div class="rec__body">
-          <h3 class="rec__name"><span class="dn">[&nbsp;project name&nbsp;]</span></h3>
-          <dl class="rec__dl">
-            <div class="rec__row"><dt>Scope</dt><dd><span class="dn">[&nbsp;scope of work&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Quantity</dt><dd><span class="dn">[&nbsp;quantity&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Units</dt><dd><span class="dn">[&nbsp;CY / LF / SF / tons&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Project size</dt><dd><span class="dn">[&nbsp;acres / value&nbsp;]</span></dd></div>
-            <div class="rec__row"><dt>Duration</dt><dd><span class="dn">[&nbsp;weeks&nbsp;]</span></dd></div>
-          </dl>
-          <p class="label" style="margin-top:22px">Work performed</p>
-          <div class="rec__work">
-            <span>Dirt</span><span>Concrete</span>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <div style="margin-top:clamp(30px,3.4vw,44px)">
-      <div class="dim dim--ink" aria-hidden="true">
-        <span class="dim__end"></span><span class="dim__run"></span>
-        <span class="dim__txt">Additional references available on request</span>
-        <span class="dim__run"></span><span class="dim__end"></span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- =========================== BUILT FOR THE BID ========================
+            <!-- =========================== BUILT FOR THE BID ========================
      The strongest block on the page, and the reason the site exists. It says
      qualification is a short conversation, then indexes the five things
      Venado can hand over — each anchored to where it lives on this page.  -->
-<section class="section bid" id="bid" aria-labelledby="bid-title">
-  <div class="grid-bg grid-bg--dark" aria-hidden="true"></div>
-  <div class="shell bid__inner">
-    <div class="bid__grid">
+            <section class="section bid" id="bid" aria-labelledby="bid-title">
+                <div class="grid-bg grid-bg--dark" aria-hidden="true"></div>
+                <div class="shell bid__inner">
+                    <div class="bid__grid">
+                        <div>
+                            <p class="eyebrow eyebrow--light reveal">Bid-ready</p>
+                            <h2 class="bid__title h2--light reveal" data-delay="1" id="bid-title">
+                                Built for
+                                <br />
+                                the bid.
+                            </h2>
+                            <p class="lede lede--light bid__lede reveal" data-delay="2">
+                                Qualifying a sitework contractor should take one email, not three weeks of chasing.
+                                Everything you need to price us, vet us and put us on the list is either on this page or
+                                one request away.
+                            </p>
+                            <div class="bid__actions reveal" data-delay="3">
+                                <a class="btn btn--foil" href="#invitation"><span>Add Us To Your Bid List</span></a>
+                                <a class="btn btn--ghost" href="#equipment"><span>Qualification Package</span></a>
+                            </div>
+                        </div>
 
-      <div>
-        <p class="eyebrow eyebrow--light reveal">Bid-ready</p>
-        <h2 class="bid__title h2--light reveal" data-delay="1" id="bid-title">Built for<br>the bid.</h2>
-        <p class="lede lede--light bid__lede reveal" data-delay="2">
-          Qualifying a sitework contractor should take one email, not three weeks of chasing.
-          Everything you need to price us, vet us and put us on the list is either on this
-          page or one request away.
-        </p>
-        <div class="bid__actions reveal" data-delay="3">
-          <a class="btn btn--foil" href="#invitation"><span>Add Us To Your Bid List</span></a>
-          <a class="btn btn--ghost" href="#equipment"><span>Qualification Package</span></a>
-        </div>
-      </div>
+                        <div class="reveal" data-delay="2">
+                            <p class="label label--light" style="margin-bottom: 18px">Available now</p>
+                            <div class="bidx">
+                                <a class="bidx__row" href="#equipment">
+                                    <span class="bidx__n">01</span>
+                                    <span class="bidx__t">Equipment schedule &mdash; owned fleet by class</span>
+                                    <span class="bidx__s">On page</span>
+                                </a>
+                                <a class="bidx__row" href="#capabilities">
+                                    <span class="bidx__n">02</span>
+                                    <span class="bidx__t">Capabilities &mdash; dirt, utilities, concrete</span>
+                                    <span class="bidx__s">On page</span>
+                                </a>
+                                <a class="bidx__row" href="#equipment">
+                                    <span class="bidx__n">03</span>
+                                    <span class="bidx__t">Typical project size and market</span>
+                                    <span class="bidx__s">On page</span>
+                                </a>
+                                <a class="bidx__row" href="#invitation">
+                                    <span class="bidx__n">04</span>
+                                    <span class="bidx__t">Capabilities cut sheet</span>
+                                    <span class="bidx__s">On request</span>
+                                </a>
+                                <a class="bidx__row" href="#projects">
+                                    <span class="bidx__n">05</span>
+                                    <span class="bidx__t">Project experience and references</span>
+                                    <span class="bidx__s">On page</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-      <div class="reveal" data-delay="2">
-        <p class="label label--light" style="margin-bottom:18px">Available now</p>
-        <div class="bidx">
-          <a class="bidx__row" href="#equipment">
-            <span class="bidx__n">01</span>
-            <span class="bidx__t">Equipment schedule &mdash; owned fleet by class</span>
-            <span class="bidx__s">On page</span>
-          </a>
-          <a class="bidx__row" href="#capabilities">
-            <span class="bidx__n">02</span>
-            <span class="bidx__t">Capabilities &mdash; dirt, utilities, concrete</span>
-            <span class="bidx__s">On page</span>
-          </a>
-          <a class="bidx__row" href="#equipment">
-            <span class="bidx__n">03</span>
-            <span class="bidx__t">Typical project size and market</span>
-            <span class="bidx__s">On page</span>
-          </a>
-          <a class="bidx__row" href="#invitation">
-            <span class="bidx__n">04</span>
-            <span class="bidx__t">Capabilities cut sheet</span>
-            <span class="bidx__s">On request</span>
-          </a>
-          <a class="bidx__row" href="#projects">
-            <span class="bidx__n">05</span>
-            <span class="bidx__t">Project experience and references</span>
-            <span class="bidx__s">On page</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ==================== SITEWORK FIRST. BUILDING NEXT. ==================
+            <!-- ==================== SITEWORK FIRST. BUILDING NEXT. ==================
      The Commercial connection. Deliberately short — it names the
      relationship and stops, so the two brands stay distinct.             -->
-<section class="first" aria-labelledby="first-title">
-  <div class="shell">
-    <div class="first__grid">
+            <section class="first" aria-labelledby="first-title">
+                <div class="shell">
+                    <div class="first__grid">
+                        <figure class="first__media reveal">
+                            <img
+                                src="img/sitework-strip.jpg"
+                                alt="An excavator loading a haul truck on a commercial pad, with the building shell rising behind it"
+                                width="1600"
+                                height="1067"
+                                loading="lazy"
+                                decoding="async" />
+                        </figure>
 
-      <figure class="first__media reveal">
-        <img src="img/sitework-strip.jpg" alt="An excavator loading a haul truck on a commercial pad, with the building shell rising behind it" width="1600" height="1067" loading="lazy" decoding="async">
-      </figure>
+                        <div>
+                            <p class="eyebrow reveal">The Venado family</p>
+                            <h2 class="first__t reveal" data-delay="1" id="first-title">
+                                Sitework first.
+                                <br />
+                                Building next.
+                            </h2>
+                            <p class="first__p reveal" data-delay="2">
+                                <strong>Venado Infrastructure and Venado Commercial sell into the same rooms</strong>
+                                &mdash; the same owners, developers and general contractors, at two different points on
+                                the same job. Either one can hand the other work, and often does.
+                            </p>
+                            <div class="first__seq reveal" data-delay="3">
+                                <b>Venado Infrastructure</b>
+                                <i>&rarr;</i>
+                                <b>Venado Commercial</b>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-      <div>
-        <p class="eyebrow reveal">The Venado family</p>
-        <h2 class="first__t reveal" data-delay="1" id="first-title">Sitework first.<br>Building next.</h2>
-        <p class="first__p reveal" data-delay="2">
-          <strong>Venado Infrastructure and Venado Commercial sell into the same rooms</strong> &mdash; the same
-          owners, developers and general contractors, at two different points on the same job.
-          Either one can hand the other work, and often does.
-        </p>
-        <div class="first__seq reveal" data-delay="3">
-          <b>Venado Infrastructure</b>
-          <i>&rarr;</i>
-          <b>Venado Commercial</b>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- =========================== BID INVITATION ===========================
+            <!-- =========================== BID INVITATION ===========================
      The contact experience is one thing: a bid invitation. Exactly the seven
      fields the brief specifies — company, name, email, phone, project, scope,
      bid date — and nothing else. Scope is picked rather than typed because
      it is the field that sorts the invitation fastest.                    -->
-<section class="section inv" id="invitation" aria-labelledby="inv-title">
-  <div class="grid-bg grid-bg--dark" aria-hidden="true"></div>
-  <div class="shell inv__inner">
-    <div class="inv__grid">
+            <section class="section inv" id="invitation" aria-labelledby="inv-title">
+                <div class="grid-bg grid-bg--dark" aria-hidden="true"></div>
+                <div class="shell inv__inner">
+                    <div class="inv__grid">
+                        <div>
+                            <p class="eyebrow eyebrow--light reveal">Bid invitation</p>
+                            <h2 class="inv__title h2--light reveal" data-delay="1" id="inv-title">
+                                Add us to your
+                                <br />
+                                bid list.
+                            </h2>
+                            <p class="lede lede--light inv__lede reveal" data-delay="2">
+                                Send the project, tell us the scope, give us the bid date. That is the whole
+                                conversation &mdash; we will confirm we are bidding and come back with questions if we
+                                have any.
+                            </p>
 
-      <div>
-        <p class="eyebrow eyebrow--light reveal">Bid invitation</p>
-        <h2 class="inv__title h2--light reveal" data-delay="1" id="inv-title">Add us to your<br>bid list.</h2>
-        <p class="lede lede--light inv__lede reveal" data-delay="2">
-          Send the project, tell us the scope, give us the bid date. That is the whole
-          conversation &mdash; we will confirm we are bidding and come back with questions if
-          we have any.
-        </p>
+                            <div class="inv__steps reveal" data-delay="3">
+                                <div class="inv__step">
+                                    <b>01</b>
+                                    <span>Send us the project.</span>
+                                </div>
+                                <div class="inv__step">
+                                    <b>02</b>
+                                    <span>Tell us the scope &mdash; dirt, utilities, concrete, or all three.</span>
+                                </div>
+                                <div class="inv__step">
+                                    <b>03</b>
+                                    <span>Give us the bid date.</span>
+                                </div>
+                            </div>
 
-        <div class="inv__steps reveal" data-delay="3">
-          <div class="inv__step"><b>01</b><span>Send us the project.</span></div>
-          <div class="inv__step"><b>02</b><span>Tell us the scope &mdash; dirt, utilities, concrete, or all three.</span></div>
-          <div class="inv__step"><b>03</b><span>Give us the bid date.</span></div>
-        </div>
+                            <!-- DATA NOTE: replace every placeholder below with real details. -->
+                            <dl class="inv__direct reveal" data-delay="4">
+                                <div class="inv__d">
+                                    <dt>Estimating</dt>
+                                    <dd>
+                                        <span class="dn dn--light">
+                                            [&nbsp;estimating@venadoinfrastructure.com&nbsp;]
+                                        </span>
+                                    </dd>
+                                </div>
+                                <div class="inv__d">
+                                    <dt>Phone</dt>
+                                    <dd><span class="dn dn--light">[&nbsp;(000) 000-0000&nbsp;]</span></dd>
+                                </div>
+                                <div class="inv__d">
+                                    <dt>Office</dt>
+                                    <dd><span class="dn dn--light">[&nbsp;Street, City, ST 00000&nbsp;]</span></dd>
+                                </div>
+                                <div class="inv__d">
+                                    <dt>Company</dt>
+                                    <dd>A Venado Partners company</dd>
+                                </div>
+                            </dl>
+                        </div>
 
-        <!-- DATA NOTE: replace every placeholder below with real details. -->
-        <dl class="inv__direct reveal" data-delay="4">
-          <div class="inv__d"><dt>Estimating</dt><dd><span class="dn dn--light">[&nbsp;estimating@venadoinfrastructure.com&nbsp;]</span></dd></div>
-          <div class="inv__d"><dt>Phone</dt><dd><span class="dn dn--light">[&nbsp;(000) 000-0000&nbsp;]</span></dd></div>
-          <div class="inv__d"><dt>Office</dt><dd><span class="dn dn--light">[&nbsp;Street, City, ST 00000&nbsp;]</span></dd></div>
-          <div class="inv__d"><dt>Company</dt><dd>A Venado Partners company</dd></div>
-        </dl>
-      </div>
+                        <div class="invform reveal" data-delay="2">
+                            <!-- The form is headed by a title block, like a sheet in a bid set. -->
+                            <div class="tblock tblock--light invform__head" aria-hidden="true">
+                                <div class="tblock__cell">
+                                    <span class="tblock__k">Form</span>
+                                    <span class="tblock__v">Bid invitation</span>
+                                </div>
+                                <div class="tblock__cell">
+                                    <span class="tblock__k">To</span>
+                                    <span class="tblock__v">Venado Infrastructure</span>
+                                </div>
+                                <div class="tblock__cell">
+                                    <span class="tblock__k">Scope</span>
+                                    <span class="tblock__v">Dirt / Utilities / Concrete</span>
+                                </div>
+                                <div class="tblock__cell">
+                                    <span class="tblock__k">Fields</span>
+                                    <span class="tblock__v">7</span>
+                                </div>
+                            </div>
 
-      <div class="invform reveal" data-delay="2">
+                            <div class="invform__body">
+                                <form class="form" id="bid-form" novalidate>
+                                    <div class="form__row">
+                                        <label class="field">
+                                            <span class="field__label">Company</span>
+                                            <input
+                                                class="field__input"
+                                                type="text"
+                                                name="company"
+                                                autocomplete="organization"
+                                                required />
+                                        </label>
+                                        <label class="field">
+                                            <span class="field__label">Name</span>
+                                            <input
+                                                class="field__input"
+                                                type="text"
+                                                name="name"
+                                                autocomplete="name"
+                                                required />
+                                        </label>
+                                    </div>
 
-        <!-- The form is headed by a title block, like a sheet in a bid set. -->
-        <div class="tblock tblock--light invform__head" aria-hidden="true">
-          <div class="tblock__cell"><span class="tblock__k">Form</span><span class="tblock__v">Bid invitation</span></div>
-          <div class="tblock__cell"><span class="tblock__k">To</span><span class="tblock__v">Venado Infrastructure</span></div>
-          <div class="tblock__cell"><span class="tblock__k">Scope</span><span class="tblock__v">Dirt / Utilities / Concrete</span></div>
-          <div class="tblock__cell"><span class="tblock__k">Fields</span><span class="tblock__v">7</span></div>
-        </div>
+                                    <div class="form__row">
+                                        <label class="field">
+                                            <span class="field__label">Email</span>
+                                            <input
+                                                class="field__input"
+                                                type="email"
+                                                name="email"
+                                                autocomplete="email"
+                                                required />
+                                        </label>
+                                        <label class="field">
+                                            <span class="field__label">Phone</span>
+                                            <input class="field__input" type="tel" name="phone" autocomplete="tel" />
+                                        </label>
+                                    </div>
 
-        <div class="invform__body">
-          <form class="form" id="bid-form" novalidate>
+                                    <label class="field">
+                                        <span class="field__label">
+                                            Project
+                                            <span class="field__opt">Name or location</span>
+                                        </span>
+                                        <input class="field__input" type="text" name="project" required />
+                                    </label>
 
-            <div class="form__row">
-              <label class="field">
-                <span class="field__label">Company</span>
-                <input class="field__input" type="text" name="company" autocomplete="organization" required>
-              </label>
-              <label class="field">
-                <span class="field__label">Name</span>
-                <input class="field__input" type="text" name="name" autocomplete="name" required>
-              </label>
-            </div>
+                                    <fieldset class="scopeset">
+                                        <legend class="field__label">
+                                            Scope
+                                            <span class="field__opt">Select all that apply</span>
+                                        </legend>
+                                        <div class="scopepick">
+                                            <label class="pick">
+                                                <input type="checkbox" name="scope" value="dirt" />
+                                                <span data-u="CY / SF">Dirt</span>
+                                            </label>
+                                            <label class="pick">
+                                                <input type="checkbox" name="scope" value="utilities" />
+                                                <span data-u="LF / EA">Utilities</span>
+                                            </label>
+                                            <label class="pick">
+                                                <input type="checkbox" name="scope" value="concrete" />
+                                                <span data-u="SF / LF">Concrete</span>
+                                            </label>
+                                        </div>
+                                    </fieldset>
 
-            <div class="form__row">
-              <label class="field">
-                <span class="field__label">Email</span>
-                <input class="field__input" type="email" name="email" autocomplete="email" required>
-              </label>
-              <label class="field">
-                <span class="field__label">Phone</span>
-                <input class="field__input" type="tel" name="phone" autocomplete="tel">
-              </label>
-            </div>
+                                    <label class="field">
+                                        <span class="field__label">Bid date</span>
+                                        <input class="field__input field__input--date" type="date" name="biddate" />
+                                    </label>
 
-            <label class="field">
-              <span class="field__label">Project<span class="field__opt">Name or location</span></span>
-              <input class="field__input" type="text" name="project" required>
-            </label>
+                                    <button class="btn btn--foil btn--full" type="submit">
+                                        <span>Add Us To Your Bid List</span>
+                                    </button>
+                                    <p class="form__note" id="form-note" role="status">
+                                        Seven fields. No sales call, no follow-up sequence.
+                                    </p>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
 
-            <fieldset class="scopeset">
-              <legend class="field__label">Scope<span class="field__opt">Select all that apply</span></legend>
-              <div class="scopepick">
-                <label class="pick">
-                  <input type="checkbox" name="scope" value="dirt">
-                  <span data-u="CY / SF">Dirt</span>
-                </label>
-                <label class="pick">
-                  <input type="checkbox" name="scope" value="utilities">
-                  <span data-u="LF / EA">Utilities</span>
-                </label>
-                <label class="pick">
-                  <input type="checkbox" name="scope" value="concrete">
-                  <span data-u="SF / LF">Concrete</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <label class="field">
-              <span class="field__label">Bid date</span>
-              <input class="field__input field__input--date" type="date" name="biddate">
-            </label>
-
-            <button class="btn btn--foil btn--full" type="submit"><span>Add Us To Your Bid List</span></button>
-            <p class="form__note" id="form-note" role="status">Seven fields. No sales call, no follow-up sequence.</p>
-          </form>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- ============================ VENADO FAMILY ===========================
+        <!-- ============================ VENADO FAMILY ===========================
      The Venado Partners lockup, used here in its correct context and
      nowhere else on the page.                                            -->
-<section class="family" aria-label="Venado family of companies">
-  <div class="shell family__inner">
-    <img class="family__logo reveal" src="img/brand/venado-logo.png" alt="Venado Partners" width="234" height="67" loading="lazy" decoding="async">
-    <p class="family__text reveal" data-delay="1">
-      <strong>Venado Infrastructure is the sitework arm of the Venado family of companies</strong>,
-      built on the same self-perform capability that Venado Commercial builds with and Venado
-      Restoration rebuilds with. One standard, one set of crews, one name behind the work.
-    </p>
-  </div>
-</section>
+        <section class="family" aria-label="Venado family of companies">
+            <div class="shell family__inner">
+                <img
+                    class="family__logo reveal"
+                    src="img/brand/venado-logo.png"
+                    alt="Venado Partners"
+                    width="234"
+                    height="67"
+                    loading="lazy"
+                    decoding="async" />
+                <p class="family__text reveal" data-delay="1">
+                    <strong>Venado Infrastructure is the sitework arm of the Venado family of companies</strong>
+                    , built on the same self-perform capability that Venado Commercial builds with and Venado
+                    Restoration rebuilds with. One standard, one set of crews, one name behind the work.
+                </p>
+            </div>
+        </section>
 
-<!-- ============================== FINAL CTA ============================= -->
-<section class="close" aria-labelledby="close-title">
-  <div class="close__media" aria-hidden="true">
-    <img src="img/cta-site.jpg" alt="" width="1900" height="1140" loading="lazy" decoding="async">
-  </div>
-  <img class="antler close__mark" src="img/brand/venado-antler-logo.png" alt="" width="534" height="626" loading="lazy" aria-hidden="true" decoding="async">
+        <!-- ============================== FINAL CTA ============================= -->
+        <section class="close" aria-labelledby="close-title">
+            <div class="close__media" aria-hidden="true">
+                <img src="img/cta-site.jpg" alt="" width="1900" height="1140" loading="lazy" decoding="async" />
+            </div>
+            <img
+                class="antler close__mark"
+                src="img/brand/venado-antler-logo.png"
+                alt=""
+                width="534"
+                height="626"
+                loading="lazy"
+                aria-hidden="true"
+                decoding="async" />
 
-  <div class="shell close__inner">
-    <p class="eyebrow eyebrow--light reveal">Next step</p>
-    <h2 class="close__title reveal" data-delay="1" id="close-title">Put us on<br>the list.</h2>
-    <p class="close__lede reveal" data-delay="2">
-      Dirt, utilities and concrete, self-performed with our own iron and our own crews &mdash;
-      and priced in quantities we stand behind.
-    </p>
+            <div class="shell close__inner">
+                <p class="eyebrow eyebrow--light reveal">Next step</p>
+                <h2 class="close__title reveal" data-delay="1" id="close-title">
+                    Put us on
+                    <br />
+                    the list.
+                </h2>
+                <p class="close__lede reveal" data-delay="2">
+                    Dirt, utilities and concrete, self-performed with our own iron and our own crews &mdash; and priced
+                    in quantities we stand behind.
+                </p>
 
-    <div class="close__actions reveal" data-delay="3">
-      <a class="btn btn--foil" href="#invitation"><span>Add Us To Your Bid List</span></a>
-      <a class="btn btn--ghost" href="#equipment"><span>Equipment &amp; Capabilities</span></a>
-    </div>
+                <div class="close__actions reveal" data-delay="3">
+                    <a class="btn btn--foil" href="#invitation"><span>Add Us To Your Bid List</span></a>
+                    <a class="btn btn--ghost" href="#equipment"><span>Equipment &amp; Capabilities</span></a>
+                </div>
 
-    <div class="close__dim reveal" data-delay="4">
-      <div class="dim dim--light" aria-hidden="true">
-        <span class="dim__end"></span><span class="dim__run"></span>
-        <span class="dim__txt">Dirt &mdash; Utilities &mdash; Concrete</span>
-        <span class="dim__run"></span><span class="dim__end"></span>
-      </div>
-    </div>
-  </div>
-</section>
+                <div class="close__dim reveal" data-delay="4">
+                    <div class="dim dim--light" aria-hidden="true">
+                        <span class="dim__end"></span>
+                        <span class="dim__run"></span>
+                        <span class="dim__txt">Dirt &mdash; Utilities &mdash; Concrete</span>
+                        <span class="dim__run"></span>
+                        <span class="dim__end"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<!-- ============================== FOOTER ============================== -->
-<footer class="footer">
-  <div class="shell">
+        <!-- ============================== FOOTER ============================== -->
+        <footer class="footer">
+            <div class="shell">
+                <div class="footer__top">
+                    <div class="footer__brandcol">
+                        <a class="brand" href="#top" aria-label="Venado Infrastructure, home">
+                            <img
+                                class="antler brand__mark"
+                                src="img/brand/venado-antler-logo.png"
+                                alt=""
+                                width="534"
+                                height="626"
+                                loading="lazy"
+                                decoding="async" />
+                            <span class="brand__type">
+                                <span class="brand__word">Venado</span>
+                                <span class="brand__div">Infrastructure</span>
+                            </span>
+                        </a>
+                        <p class="footer__blurb">
+                            Self-performed sitework: the dirt, the utilities and the concrete that every project starts
+                            with. Own iron, own crews, and quantities we stand behind.
+                        </p>
+                    </div>
 
-    <div class="footer__top">
+                    <div>
+                        <p class="footer__ttl">Navigate</p>
+                        <nav class="footer__nav" aria-label="Footer">
+                            <a href="#capabilities">Capabilities</a>
+                            <a href="#quantities">Quantities</a>
+                            <a href="#equipment">Equipment &amp; Capabilities</a>
+                            <a href="#projects">Project Record</a>
+                            <a href="#bid">Built For The Bid</a>
+                            <a href="#invitation">Add Us To Your Bid List</a>
+                        </nav>
+                    </div>
 
-      <div class="footer__brandcol">
-        <a class="brand" href="#top" aria-label="Venado Infrastructure, home">
-          <img class="antler brand__mark" src="img/brand/venado-antler-logo.png" alt="" width="534" height="626" loading="lazy" decoding="async">
-          <span class="brand__type">
-            <span class="brand__word">Venado</span>
-            <span class="brand__div">Infrastructure</span>
-          </span>
-        </a>
-        <p class="footer__blurb">
-          Self-performed sitework: the dirt, the utilities and the concrete that every project
-          starts with. Own iron, own crews, and quantities we stand behind.
-        </p>
-      </div>
+                    <div>
+                        <p class="footer__ttl">Estimating</p>
+                        <!-- DATA NOTE: replace placeholder contact details. -->
+                        <div class="footer__contact">
+                            <span class="dn dn--light">[&nbsp;(000) 000-0000&nbsp;]</span>
+                            <span class="dn dn--light">[&nbsp;estimating@venadoinfrastructure.com&nbsp;]</span>
+                            <span class="dn dn--light">[&nbsp;Street, City, ST 00000&nbsp;]</span>
+                        </div>
+                    </div>
+                </div>
 
-      <div>
-        <p class="footer__ttl">Navigate</p>
-        <nav class="footer__nav" aria-label="Footer">
-          <a href="#capabilities">Capabilities</a>
-          <a href="#quantities">Quantities</a>
-          <a href="#equipment">Equipment &amp; Capabilities</a>
-          <a href="#projects">Project Record</a>
-          <a href="#bid">Built For The Bid</a>
-          <a href="#invitation">Add Us To Your Bid List</a>
-        </nav>
-      </div>
+                <div class="footer__bottom">
+                    <span>A Venado Partners company</span>
+                    <span>
+                        &copy;
+                        <span id="year">2026</span>
+                        Venado Infrastructure. All rights reserved.
+                    </span>
+                </div>
+            </div>
+        </footer>
 
-      <div>
-        <p class="footer__ttl">Estimating</p>
-        <!-- DATA NOTE: replace placeholder contact details. -->
-        <div class="footer__contact">
-          <span class="dn dn--light">[&nbsp;(000) 000-0000&nbsp;]</span>
-          <span class="dn dn--light">[&nbsp;estimating@venadoinfrastructure.com&nbsp;]</span>
-          <span class="dn dn--light">[&nbsp;Street, City, ST 00000&nbsp;]</span>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="footer__bottom">
-      <span>A Venado Partners company</span>
-      <span>&copy; <span id="year">2026</span> Venado Infrastructure. All rights reserved.</span>
-    </div>
-
-  </div>
-</footer>
-
-<script src="js/main.js"></script>
-</body>
+        <script src="js/main.js"></script>
+    </body>
 </html>
+<style id="et-critical-inline-css">
+    body,
+    .et_pb_column_1_2 .et_quote_content blockquote cite,
+    .et_pb_column_1_2 .et_link_content a.et_link_main_url,
+    .et_pb_column_1_3 .et_quote_content blockquote cite,
+    .et_pb_column_3_8 .et_quote_content blockquote cite,
+    .et_pb_column_1_4 .et_quote_content blockquote cite,
+    .et_pb_blog_grid .et_quote_content blockquote cite,
+    .et_pb_column_1_3 .et_link_content a.et_link_main_url,
+    .et_pb_column_3_8 .et_link_content a.et_link_main_url,
+    .et_pb_column_1_4 .et_link_content a.et_link_main_url,
+    .et_pb_blog_grid .et_link_content a.et_link_main_url,
+    body .et_pb_bg_layout_light .et_pb_post .post-content,
+    body .et_pb_bg_layout_dark .et_pb_post .post-content {
+        font-size: 16px;
+    }
+    .et_pb_slide_content,
+    .et_pb_best_value {
+        font-size: 18px;
+    }
+    body {
+        color: var(--gcid-body-color, #333333);
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: var(--gcid-heading-color, #00142b);
+    }
+    body,
+    .et_pb_column_1_2 .et_quote_content blockquote cite,
+    .et_pb_column_1_2 .et_link_content a.et_link_main_url,
+    .et_pb_column_1_3 .et_quote_content blockquote cite,
+    .et_pb_column_3_8 .et_quote_content blockquote cite,
+    .et_pb_column_1_4 .et_quote_content blockquote cite,
+    .et_pb_blog_grid .et_quote_content blockquote cite,
+    .et_pb_column_1_3 .et_link_content a.et_link_main_url,
+    .et_pb_column_3_8 .et_link_content a.et_link_main_url,
+    .et_pb_column_1_4 .et_link_content a.et_link_main_url,
+    .et_pb_blog_grid .et_link_content a.et_link_main_url,
+    body .et_pb_bg_layout_light .et_pb_post .post-content,
+    body .et_pb_bg_layout_dark .et_pb_post .post-content {
+        font-weight: 400;
+    }
+    .et_pb_slide_content,
+    .et_pb_best_value {
+        font-weight: 400;
+    }
+    #et_search_icon:hover,
+    .mobile_menu_bar:before,
+    .mobile_menu_bar:after,
+    .et_toggle_slide_menu:after,
+    .et-social-icon a:hover,
+    .et_pb_sum,
+    .et_pb_pricing li a,
+    .et_pb_pricing_table_button,
+    .et_overlay:before,
+    .entry-summary p.price ins,
+    .et_pb_member_social_links a:hover,
+    .et_pb_widget li a:hover,
+    .et_pb_filterable_portfolio .et_pb_portfolio_filters li a.active,
+    .et_pb_filterable_portfolio .et_pb_portofolio_pagination ul li a.active,
+    .et_pb_gallery .et_pb_gallery_pagination ul li a.active,
+    .wp-pagenavi span.current,
+    .wp-pagenavi a:hover,
+    .nav-single a,
+    .tagged_as a,
+    .posted_in a {
+        color: #03244f;
+    }
+    .et_pb_contact_submit,
+    .et_password_protected_form .et_submit_button,
+    .et_pb_bg_layout_light .et_pb_newsletter_button,
+    .comment-reply-link,
+    .form-submit .et_pb_button,
+    .et_pb_bg_layout_light .et_pb_promo_button,
+    .et_pb_bg_layout_light .et_pb_more_button,
+    .et_pb_contact p input[type='checkbox']:checked + label i:before,
+    .et_pb_bg_layout_light.et_pb_module.et_pb_button {
+        color: #03244f;
+    }
+    .footer-widget h4 {
+        color: #03244f;
+    }
+    .et-search-form,
+    .nav li ul,
+    .et_mobile_menu,
+    .footer-widget li:before,
+    .et_pb_pricing li:before,
+    blockquote {
+        border-color: #03244f;
+    }
+    .et_pb_counter_amount,
+    .et_pb_featured_table .et_pb_pricing_heading,
+    .et_quote_content,
+    .et_link_content,
+    .et_audio_content,
+    .et_pb_post_slider.et_pb_bg_layout_dark,
+    .et_slide_in_menu_container,
+    .et_pb_contact p input[type='radio']:checked + label i:before {
+        background-color: #03244f;
+    }
+    .container,
+    .et_pb_row:not([class*='et_flex_column']),
+    .et_pb_slider .et_pb_container,
+    .et_pb_fullwidth_section .et_pb_title_container,
+    .et_pb_fullwidth_section .et_pb_title_featured_container,
+    .et_pb_fullwidth_header:not(.et_pb_fullscreen) .et_pb_fullwidth_header_container {
+        max-width: 1280px;
+    }
+    .et_boxed_layout #page-container,
+    .et_boxed_layout.et_non_fixed_nav.et_transparent_nav #page-container #top-header,
+    .et_boxed_layout.et_non_fixed_nav.et_transparent_nav #page-container #main-header,
+    .et_fixed_nav.et_boxed_layout #page-container #top-header,
+    .et_fixed_nav.et_boxed_layout #page-container #main-header,
+    .et_boxed_layout #page-container .container,
+    .et_boxed_layout #page-container .et_pb_row {
+        max-width: 1440px;
+    }
+    .et_secondary_nav_enabled #page-container #top-header {
+        background-color: #00264f !important;
+    }
+    #et-secondary-nav li ul {
+        background-color: #00264f;
+    }
+    #et-secondary-nav li ul {
+        background-color: #000000;
+    }
+    #main-header .nav li ul a {
+        color: rgba(0, 0, 0, 0.7);
+    }
+    #top-menu li.current-menu-ancestor > a,
+    #top-menu li.current-menu-item > a,
+    #top-menu li.current_page_item > a {
+        color: #03244f;
+    }
+    .footer-widget .et_pb_widget div,
+    .footer-widget .et_pb_widget ul,
+    .footer-widget .et_pb_widget ol,
+    .footer-widget .et_pb_widget label {
+        line-height: 1.7em;
+    }
+    #footer-widgets .footer-widget li:before {
+        top: 10.6px;
+    }
+    #et-footer-nav .bottom-nav li.current-menu-item a {
+        color: #2ea3f2;
+    }
+    #footer-info {
+        font-size: 13px;
+    }
+    body .et_pb_button {
+        border-color: #03244f;
+    }
+    body.et_pb_button_helper_class .et_pb_button,
+    body.et_pb_button_helper_class .et_pb_module.et_pb_button {
+        color: #ffffff;
+    }
+    body .et_pb_bg_layout_light.et_pb_button:hover,
+    body .et_pb_bg_layout_light .et_pb_button:hover,
+    .et_pb_module .et_pb_button:hover,
+    body .et_pb_button:hover {
+        color: #ffffff;
+        border-radius: 0px;
+    }
+    @media only screen and (min-width: 981px) {
+        .et_header_style_left #et-top-navigation,
+        .et_header_style_split #et-top-navigation {
+            padding: 35px 0 0 0;
+        }
+        .et_header_style_left #et-top-navigation nav > ul > li > a,
+        .et_header_style_split #et-top-navigation nav > ul > li > a {
+            padding-bottom: 35px;
+        }
+        .et_header_style_split .centered-inline-logo-wrap {
+            width: 70px;
+            margin: -70px 0;
+        }
+        .et_header_style_split .centered-inline-logo-wrap #logo {
+            max-height: 70px;
+        }
+        .et_pb_svg_logo.et_header_style_split .centered-inline-logo-wrap #logo {
+            height: 70px;
+        }
+        .et_header_style_centered #top-menu > li > a {
+            padding-bottom: 13px;
+        }
+        .et_header_style_slide #et-top-navigation,
+        .et_header_style_fullscreen #et-top-navigation {
+            padding: 26px 0 26px 0 !important;
+        }
+        .et_header_style_centered #main-header .logo_container {
+            height: 70px;
+        }
+        #logo {
+            max-height: 60%;
+        }
+        .et_pb_svg_logo #logo {
+            height: 60%;
+        }
+        .et_header_style_centered.et_hide_primary_logo #main-header:not(.et-fixed-header) .logo_container,
+        .et_header_style_centered.et_hide_fixed_logo #main-header.et-fixed-header .logo_container {
+            height: 12.6px;
+        }
+        .et_header_style_left .et-fixed-header #et-top-navigation,
+        .et_header_style_split .et-fixed-header #et-top-navigation {
+            padding: 28px 0 0 0;
+        }
+        .et_header_style_left .et-fixed-header #et-top-navigation nav > ul > li > a,
+        .et_header_style_split .et-fixed-header #et-top-navigation nav > ul > li > a {
+            padding-bottom: 28px;
+        }
+        .et_header_style_centered header#main-header.et-fixed-header .logo_container {
+            height: 55px;
+        }
+        .et_header_style_split #main-header.et-fixed-header .centered-inline-logo-wrap {
+            width: 55px;
+            margin: -55px 0;
+        }
+        .et_header_style_split .et-fixed-header .centered-inline-logo-wrap #logo {
+            max-height: 55px;
+        }
+        .et_pb_svg_logo.et_header_style_split .et-fixed-header .centered-inline-logo-wrap #logo {
+            height: 55px;
+        }
+        .et_header_style_slide .et-fixed-header #et-top-navigation,
+        .et_header_style_fullscreen .et-fixed-header #et-top-navigation {
+            padding: 19px 0 19px 0 !important;
+        }
+        .et_fixed_nav #page-container .et-fixed-header#top-header {
+            background-color: #03244f !important;
+        }
+        .et_fixed_nav #page-container .et-fixed-header#top-header #et-secondary-nav li ul {
+            background-color: #03244f;
+        }
+    }
+    @media only screen and (min-width: 1600px) {
+        .et_block_row {
+            padding: 32px 0;
+        }
+        .et_pb_section {
+            padding: 64px 0;
+        }
+        .single.et_pb_pagebuilder_layout.et_full_width_page .et_post_meta_wrapper {
+            padding-top: 96px;
+        }
+        .et_pb_fullwidth_section {
+            padding: 0;
+        }
+    }
+    h1,
+    h1.et_pb_contact_main_title,
+    .et_pb_title_container h1 {
+        font-weight: 400;
+    }
+    h2,
+    .product .related h2,
+    .et_pb_column_1_2 .et_quote_content blockquote p {
+        font-weight: 400;
+    }
+    h3 {
+        font-weight: 400;
+    }
+    h4,
+    .et_pb_circle_counter h3,
+    .et_pb_number_counter h3,
+    .et_pb_column_1_3 .et_pb_post h2,
+    .et_pb_column_1_4 .et_pb_post h2,
+    .et_pb_blog_grid h2,
+    .et_pb_column_1_3 .et_quote_content blockquote p,
+    .et_pb_column_3_8 .et_quote_content blockquote p,
+    .et_pb_column_1_4 .et_quote_content blockquote p,
+    .et_pb_blog_grid .et_quote_content blockquote p,
+    .et_pb_column_1_3 .et_link_content h2,
+    .et_pb_column_3_8 .et_link_content h2,
+    .et_pb_column_1_4 .et_link_content h2,
+    .et_pb_blog_grid .et_link_content h2,
+    .et_pb_column_1_3 .et_audio_content h2,
+    .et_pb_column_3_8 .et_audio_content h2,
+    .et_pb_column_1_4 .et_audio_content h2,
+    .et_pb_blog_grid .et_audio_content h2,
+    .et_pb_column_3_8 .et_pb_audio_module_content h2,
+    .et_pb_column_1_3 .et_pb_audio_module_content h2,
+    .et_pb_gallery_grid .et_pb_gallery_item h3,
+    .et_pb_portfolio_grid .et_pb_portfolio_item h2,
+    .et_pb_filterable_portfolio_grid .et_pb_portfolio_item h2 {
+        font-weight: 400;
+    }
+    h5 {
+        font-weight: 400;
+    }
+    h6 {
+        font-weight: 400;
+    }
+    .et_pb_slide_description .et_pb_slide_title {
+        font-weight: 400;
+    }
+    .et_pb_gallery_grid .et_pb_gallery_item h3,
+    .et_pb_portfolio_grid .et_pb_portfolio_item h2,
+    .et_pb_filterable_portfolio_grid .et_pb_portfolio_item h2,
+    .et_pb_column_1_4 .et_pb_audio_module_content h2 {
+        font-weight: 400;
+    }
+    @media only screen and (max-width: 980px) {
+        .et_header_style_centered .mobile_nav .select_page,
+        .et_header_style_split .mobile_nav .select_page,
+        .et_mobile_menu li a,
+        .mobile_menu_bar:before,
+        .et_nav_text_color_light #top-menu > li > a,
+        .et_nav_text_color_dark #top-menu > li > a,
+        #top-menu a,
+        .et_mobile_menu li a,
+        #et_search_icon:before,
+        #et_top_search .et-search-form input,
+        .et_search_form_container input,
+        #et-top-navigation .et-cart-info {
+            color: rgba(0, 0, 0, 0.6);
+        }
+        .et_close_search_field:after {
+            color: rgba(0, 0, 0, 0.6) !important;
+        }
+        .et_search_form_container input::-moz-placeholder {
+            color: rgba(0, 0, 0, 0.6);
+        }
+        .et_search_form_container input::-webkit-input-placeholder {
+            color: rgba(0, 0, 0, 0.6);
+        }
+        .et_search_form_container input:-ms-input-placeholder {
+            color: rgba(0, 0, 0, 0.6);
+        }
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: var(--et_global_heading_font);
+    }
+    body,
+    input,
+    textarea,
+    select {
+        font-family: var(--et_global_body_font);
+    }
+    header .et_pb_section {
+        position: absolute;
+    }
+    .wa-ninja-form .submit-container .submit-wrap input.ninja-forms-field {
+        background: #6b4fd8;
+        font-weight: 600;
+        padding: 14px 30px !important;
+        height: unset;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .wa-ninja-form .submit-container .submit-wrap input.ninja-forms-field:hover {
+        background: #4b32b0;
+        color: #fff;
+    }
+    .wa-ninja-form input:not([type='button']),
+    .wa-ninja-form textarea {
+        background: transparent;
+        border-color: #e5e5e5 !important;
+        border-radius: 6px;
+        overflow: hidden !important;
+    }
+    .wa-ninja-form label {
+        font-size: 16px;
+        font-weight: 500;
+    }
+    a.et_pb_video_play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        margin: 0 !important;
+    }
+    .play > span {
+        cursor: pointer;
+        box-shadow:
+            0px 0px 0px 10px #f895004a,
+            0px 0px 0px 20px #f8950045;
+        transition: all 0.4s ease-in-out;
+    }
+    .play > span:hover {
+        box-shadow:
+            0px 0px 0px 15px #f895004a,
+            0px 0px 0px 25px #f8950045;
+    }
+    span.et_pb_group_carousel_arrow.et_pb_group_carousel_arrow_prev,
+    span.et_pb_group_carousel_arrow.et_pb_group_carousel_arrow_next {
+        position: absolute;
+        top: -50px;
+    }
+    span.et_pb_group_carousel_arrow.et_pb_group_carousel_arrow_prev {
+        left: unset;
+        right: 60px;
+    }
+    span.et_pb_group_carousel_arrow.et_pb_group_carousel_arrow_prev:hover .et-pb-icon,
+    span.et_pb_group_carousel_arrow.et_pb_group_carousel_arrow_next:hover .et-pb-icon {
+        color: #fff;
+    }
+    .quote .et_pb_text_inner h3::before {
+        content: open-quote;
+        color: #0c71c3;
+    }
+    .quote .et_pb_text_inner h3::after {
+        content: close-quote;
+        color: #0c71c3;
+    }
+    .preset--module--divi-button--p30ovh7y71_wrapper .preset--module--divi-button--p30ovh7y71,
+    .preset--module--divi-button--p30ovh7y71_wrapper .preset--module--divi-button--p30ovh7y71:hover {
+        padding-top: 12px !important;
+        padding-right: 25px !important;
+        padding-bottom: 12px !important;
+        padding-left: 25px !important;
+    }
+    .preset--module--divi-button--p30ovh7y71_wrapper {
+        text-align: left;
+    }
+    .preset--module--divi-button--p30ovh7y71_wrapper .preset--module--divi-button--p30ovh7y71 {
+        text-align: left;
+        margin-left: 0;
+        margin-right: auto;
+    }
+    body #page-container .et_pb_section .preset--module--divi-button--p30ovh7y71 {
+        background-color: var(--gcid-3oct1f5ye9);
+        font-weight: 600;
+        color: #ffffff !important;
+        font-size: 16px !important;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-width: 1px;
+        border-color: var(--gcid-3oct1f5ye9);
+        border-style: solid;
+        transition-property:
+            background-color, border-bottom-left-radius, border-bottom-right-radius, border-color,
+            border-top-left-radius, border-top-right-radius, color;
+        transition-duration: 300ms;
+        transition-timing-function: ease;
+        transition-delay: 0ms;
+    }
+    body #page-container .et_pb_section .preset--module--divi-button--p30ovh7y71:hover {
+        background-color: var(--gcid-n7dubbj5wt);
+        color: #ffffff !important;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-color: var(--gcid-n7dubbj5wt);
+    }
+    body #page-container .et_pb_section .preset--module--divi-button--p30ovh7y71:before,
+    body #page-container .et_pb_section .preset--module--divi-button--p30ovh7y71:after {
+        display: none !important;
+    }
+    .preset--module--divi-button--p30ovh7y71 > .et-pb-parallax-content {
+        position: relative;
+        z-index: 1;
+    }
+    .preset--module--divi-button--p4p5c4fy46_wrapper .preset--module--divi-button--p4p5c4fy46,
+    .preset--module--divi-button--p4p5c4fy46_wrapper .preset--module--divi-button--p4p5c4fy46:hover {
+        padding-top: 12px !important;
+        padding-right: 25px !important;
+        padding-bottom: 12px !important;
+        padding-left: 25px !important;
+    }
+    .preset--module--divi-button--p4p5c4fy46_wrapper {
+        text-align: left;
+    }
+    .preset--module--divi-button--p4p5c4fy46_wrapper .preset--module--divi-button--p4p5c4fy46 {
+        text-align: left;
+        margin-left: 0;
+        margin-right: auto;
+    }
+    body #page-container .et_pb_section .preset--module--divi-button--p4p5c4fy46 {
+        background-color: hsl(from var(--gcid-3oct1f5ye9) calc(h + 0) calc(s + 0) calc(l + 0) / 0);
+        font-weight: 600;
+        color: #ffffff !important;
+        font-size: 16px !important;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-width: 1px;
+        border-color: var(--gcid-zju7ko5n7w);
+        border-style: solid;
+        transition-property:
+            background-color, border-bottom-left-radius, border-bottom-right-radius, border-color,
+            border-top-left-radius, border-top-right-radius, color;
+        transition-duration: 300ms;
+        transition-timing-function: ease;
+        transition-delay: 0ms;
+    }
+    body #page-container .et_pb_section .preset--module--divi-button--p4p5c4fy46:hover {
+        background-color: hsl(from var(--gcid-n7dubbj5wt) calc(h + 0) calc(s + 0) calc(l + 0) / 0.16);
+        color: var(--gcid-zju7ko5n7w) !important;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-color: var(--gcid-n7dubbj5wt);
+    }
+    body #page-container .et_pb_section .preset--module--divi-button--p4p5c4fy46:before,
+    body #page-container .et_pb_section .preset--module--divi-button--p4p5c4fy46:after {
+        display: none !important;
+    }
+    .preset--module--divi-button--p4p5c4fy46 > .et-pb-parallax-content {
+        position: relative;
+        z-index: 1;
+    }
+    @media only screen and (max-width: 980px) {
+        body #page-container .et_pb_section .preset--module--divi-button--p30ovh7y71 {
+            background-color: var(--gcid-3oct1f5ye9);
+        }
+        body #page-container .et_pb_section .preset--module--divi-button--p4p5c4fy46 {
+            background-color: hsl(from var(--gcid-3oct1f5ye9) calc(h + 0) calc(s + 0) calc(l + 0) / 0);
+        }
+    }
+    @media only screen and (max-width: 767px) {
+        body #page-container .et_pb_section .preset--module--divi-button--p30ovh7y71 {
+            font-size: 14px !important;
+        }
+        body #page-container .et_pb_section .preset--module--divi-button--p4p5c4fy46 {
+            font-size: 14px !important;
+        }
+    }
+    .et-l--header > .et_builder_inner_content .et_pb_section.et_pb_section_0_tb_header {
+        background-color: RGBA(255, 255, 255, 0) !important;
+    }
+    .et-l--header > .et_builder_inner_content .et_pb_section.et_pb_section_0_tb_header.et_pb_sticky {
+        background-color: var(--gcid-iairm17iav) !important;
+    }
+    .et_pb_section_0_tb_header.et_pb_section {
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+    .et_pb_section_0_tb_header {
+        width: 100%;
+        box-shadow: 0px 10px 10px -6px RGBA(255, 255, 255, 0);
+        z-index: 10;
+    }
+    .et_pb_section_0_tb_header.et_pb_sticky {
+        border-bottom-width: 1px;
+        border-bottom-color: rgba(3, 36, 79, 0.1);
+        border-bottom-style: solid;
+        box-shadow: 0px 10px 10px -6px rgba(3, 36, 79, 0.05);
+        backdrop-filter: blur(20px);
+    }
+    .et_pb_section_0_tb_header,
+    .et-l--header > .et_builder_inner_content .et_pb_section.et_pb_section_0_tb_header {
+        transition-property: background-color, border-bottom-color, border-bottom-width, box-shadow;
+        transition-duration: 300ms;
+        transition-timing-function: ease;
+        transition-delay: 0ms;
+    }
+    .et_pb_section_0 {
+        background-repeat: no-repeat !important;
+        background-image: url('https://acumenfl.com/wp-content/uploads/Luxury-hotel-exterior-at-dusk-city-skyline-behind.webp') !important;
+        min-height: 85vh;
+        justify-content: end;
+    }
+    .et_pb_section_0.et_pb_section {
+        padding-top: 164px;
+    }
+    .et_pb_section_0:before {
+        position: absolute;
+        content: '';
+        background:
+            linear-gradient(
+                90deg,
+                #002040 0%,
+                rgba(0, 32, 64, 0.9) 34%,
+                rgba(0, 32, 64, 0.45) 66%,
+                rgba(0, 32, 64, 0.2) 100%
+            ),
+            linear-gradient(
+                180deg,
+                rgba(0, 32, 64, 0.55) 0%,
+                transparent 22%,
+                transparent 60%,
+                rgba(0, 32, 64, 0.85) 100%
+            );
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+    }
+    .et_pb_row_0_tb_header.et_pb_row {
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+        transition-property: padding-bottom, padding-left, padding-right, padding-top;
+        transition-duration: 300ms;
+        transition-timing-function: ease;
+        transition-delay: 0ms;
+    }
+    .et_pb_sticky .et_pb_row_0_tb_header.et_pb_row {
+        padding-top: 6px !important;
+        padding-bottom: 6px !important;
+    }
+    .et_pb_row_0 {
+        max-width: 1280px !important;
+        flex-wrap: nowrap;
+    }
+    .et_pb_column_0_tb_header {
+        --et-pb-icon-self-align: center;
+    }
+    .et_pb_column_0 {
+        --vertical-gap: 10px;
+        --et-pb-icon-self-align: center;
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu {
+        background-color: RGBA(255, 255, 255, 0);
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu ul li a {
+        color: var(--gcid-a986fe90-86bc-42b7-a9fa-bb044d7e1e49);
+        font-size: 16px;
+        transition-property: color;
+        transition-duration: 300ms;
+        transition-timing-function: ease;
+        transition-delay: 0ms;
+    }
+    .et_pb_sticky .et_pb_menu_0_tb_header.et_pb_menu ul li a {
+        color: var(--gcid-zju7ko5n7w);
+    }
+    .et_pb_menu_0_tb_header .et_pb_menu_inner_container > .et_pb_menu__logo-wrap,
+    .et_pb_menu_0_tb_header .et_pb_menu__logo-slot {
+        max-width: 185px;
+    }
+    .et_pb_menu_0_tb_header .et_pb_menu__logo-wrap img {
+        filter: saturate(0%) brightness(68%) contrast(122%) invert(100%);
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu .nav li ul,
+    .et_pb_menu_0_tb_header.et_pb_menu .et_mobile_menu,
+    .et_pb_menu_0_tb_header .et_mobile_menu ul {
+        background-color: #ffffff !important;
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu .nav li ul.sub-menu a,
+    .et_pb_menu_0_tb_header.et_pb_menu .et_mobile_menu a {
+        color: #03244f !important;
+    }
+    .et_pb_menu_0_tb_header .et_pb_menu__icon.et_pb_menu__cart-button,
+    .et_pb_menu_0_tb_header .et_pb_menu__icon.et_pb_menu__search-button,
+    .et_pb_menu_0_tb_header .et_pb_menu__icon.et_pb_menu__close-search-button {
+        color: var(--gcid-primary-color);
+        font-size: 17px;
+    }
+    .et_pb_menu_0_tb_header .mobile_nav .mobile_menu_bar:before {
+        color: #ffffff;
+        font-size: 42px;
+        transition-property: color;
+        transition-duration: 300ms;
+        transition-timing-function: ease;
+        transition-delay: 0ms;
+    }
+    .et_pb_sticky .et_pb_menu_0_tb_header .mobile_nav .mobile_menu_bar:before {
+        color: #03244f;
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu--collapsible-mobile
+        .et_mobile_menu
+        .mobile-toggle
+        .et_pb_menu__collapsible-icon:before {
+        font-size: 24px !important;
+        font-family: 'ETmodules' !important;
+        content: '\4c' !important;
+        font-weight: 400 !important;
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu--collapsible-mobile
+        .et_mobile_menu
+        li.et_pb_collapsible_menu_open
+        > .mobile-toggle
+        .et_pb_menu__collapsible-icon:before {
+        font-size: 24px !important;
+        font-family: 'ETmodules' !important;
+        content: '\4b' !important;
+        font-weight: 400 !important;
+    }
+    .et_pb_menu_0_tb_header {
+        text-align: right;
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu .nav li ul,
+    .et_pb_menu_0_tb_header.et_pb_menu .et_mobile_menu {
+        border-color: #03244f !important;
+    }
+    .et_pb_menu_0_tb_header .nav li.et-reverse-direction-nav[data-reverse-reason='nested'] li ul,
+    .et_pb_menu_0_tb_header .nav li.et-reverse-direction-nav[data-reverse-reason='both'] li ul {
+        left: auto;
+        right: 240px;
+    }
+    .et_pb_menu_0_tb_header .nav li.et-reverse-direction-nav[data-reverse-reason='first-level'] > ul,
+    .et_pb_menu_0_tb_header .nav li.et-reverse-direction-nav[data-reverse-reason='both'] > ul,
+    .et_pb_menu_0_tb_header .nav li.et-reverse-direction-nav[data-reverse-reason='first-level'] > .sub-menu,
+    .et_pb_menu_0_tb_header .nav li.et-reverse-direction-nav[data-reverse-reason='both'] > .sub-menu {
+        left: auto;
+        right: 2px;
+    }
+    .et_pb_menu_0_tb_header.et_pb_menu--style-left_aligned.et_pb_text_align_right .et_pb_menu__menu > nav > ul {
+        margin-right: 0;
+    }
+    .et_pb_text_0 {
+        text-align: start;
+    }
+    .et_pb_text_0 .et_pb_text_inner h1 {
+        font-weight: 700;
+        color: var(--gcid-zju7ko5n7w) !important;
+        font-size: var(--gvid-8qkvyxd7ua);
+        line-height: 1.1em;
+    }
+    .et_pb_divider_0 {
+        width: 60px !important;
+        box-sizing: content-box;
+    }
+    .et_pb_divider_0:before {
+        height: 0;
+        top: 50% !important;
+        bottom: auto !important;
+        transform: translateY(-50%);
+        border-top-color: var(--gcid-3oct1f5ye9);
+        border-top-style: solid;
+        border-top-width: 4px;
+    }
+    .et_pb_group_0 {
+        flex-direction: row;
+        --flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .et_pb_number_counter_0,
+    .et_pb_number_counter_1,
+    .et_pb_number_counter_2 {
+        padding-right: 30px;
+        border-color: hsl(from var(--gcid-g29i1zxpdl) calc(h + 0) calc(s + 0) calc(l + 0) / 0.5);
+        border-right-width: 1px;
+        border-right-style: solid;
+    }
+    .et_pb_number_counter_0 .title,
+    .et_pb_number_counter_0 .percent,
+    .et_pb_number_counter_1 .title,
+    .et_pb_number_counter_1 .percent,
+    .et_pb_number_counter_2 .title,
+    .et_pb_number_counter_2 .percent {
+        text-align: center;
+    }
+    .et_pb_number_counter_0.et_pb_number_counter h3,
+    .et_pb_number_counter_0.et_pb_number_counter h1.title,
+    .et_pb_number_counter_0.et_pb_number_counter h2.title,
+    .et_pb_number_counter_0.et_pb_number_counter h4.title,
+    .et_pb_number_counter_0.et_pb_number_counter h5.title,
+    .et_pb_number_counter_0.et_pb_number_counter h6.title,
+    .et_pb_number_counter_1.et_pb_number_counter h3,
+    .et_pb_number_counter_1.et_pb_number_counter h1.title,
+    .et_pb_number_counter_1.et_pb_number_counter h2.title,
+    .et_pb_number_counter_1.et_pb_number_counter h4.title,
+    .et_pb_number_counter_1.et_pb_number_counter h5.title,
+    .et_pb_number_counter_1.et_pb_number_counter h6.title,
+    .et_pb_number_counter_2.et_pb_number_counter h3,
+    .et_pb_number_counter_2.et_pb_number_counter h1.title,
+    .et_pb_number_counter_2.et_pb_number_counter h2.title,
+    .et_pb_number_counter_2.et_pb_number_counter h4.title,
+    .et_pb_number_counter_2.et_pb_number_counter h5.title,
+    .et_pb_number_counter_2.et_pb_number_counter h6.title {
+        color: var(--gcid-zju7ko5n7w) !important;
+        font-size: 16px;
+        line-height: 1.3em;
+        text-align: left;
+    }
+    .et_pb_number_counter_0.et_pb_number_counter .percent p,
+    .et_pb_number_counter_1.et_pb_number_counter .percent p,
+    .et_pb_number_counter_2.et_pb_number_counter .percent p {
+        font-weight: 700;
+        color: var(--gcid-zju7ko5n7w);
+        font-size: var(--gvid-i1o0qstsqv);
+        line-height: 30px;
+        text-align: left;
+    }
+    .et_pb_image_0 {
+        grid-column: span 2 !important;
+    }
+    .et_pb_button_0_wrapper,
+    .et_pb_button_1_wrapper {
+        text-align: left;
+    }
+    .et_pb_button_0_wrapper .et_pb_button_0,
+    .et_pb_button_1_wrapper .et_pb_button_1 {
+        text-align: left;
+        margin-left: 0;
+        margin-right: auto;
+    }
+    body #page-container .et_pb_section .et_pb_button_0:before,
+    body #page-container .et_pb_section .et_pb_button_0:after,
+    body #page-container .et_pb_section .et_pb_button_1:before,
+    body #page-container .et_pb_section .et_pb_button_1:after {
+        display: none !important;
+    }
+    .et_pb_button_0 > .et-pb-parallax-content,
+    .et_pb_button_1 > .et-pb-parallax-content {
+        position: relative;
+        z-index: 1;
+    }
+    .et-l--post > .et_builder_inner_content .et_pb_section.et_pb_section_1 {
+        background-color: var(--gcid-j1k7t1bzd6) !important;
+    }
+    .et_pb_section_1.et_pb_section {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .et_pb_section_1 {
+        border-color: var(--gcid-3oct1f5ye9);
+        border-bottom-width: 5px;
+        border-bottom-style: solid;
+    }
+    .et_pb_row_1 {
+        --horizontal-gap: 24px;
+        flex-wrap: nowrap;
+    }
+    .et_pb_row_1 > [class*='et_flex_column'],
+    .et_pb_column_1 > [class*='et_flex_column'] {
+        --horizontal-gap-parent: 24px;
+    }
+    .et_pb_column_1 {
+        --horizontal-gap: 24px;
+        --column-count: 3;
+        grid-template-columns: repeat(var(--column-count), minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: auto;
+        grid-auto-flow: row;
+        --et-pb-icon-self-align: center;
+    }
+    .et_pb_text_1 {
+        margin-bottom: 20px !important;
+        text-align: start;
+    }
+    .et_pb_text_1 .et_pb_text_inner {
+        color: var(--gcid-zju7ko5n7w) !important;
+        font-size: 18px;
+        line-height: 1.8em;
+    }
+    .et_pb_image_1 {
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    .et_pb_image_1 .et_pb_image_wrap img {
+        height: 106px;
+        width: auto;
+    }
+    .et_pb_column_2 {
+        --column-count: 5;
+        grid-template-columns: repeat(var(--column-count), minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: auto;
+        grid-auto-flow: row;
+        align-items: center;
+        --et-pb-icon-self-align: center;
+    }
+    .et_pb_text_2 {
+        margin-top: 10px !important;
+        text-align: start;
+    }
+    .et_pb_text_2 .et_pb_text_inner {
+        font-weight: 600;
+        color: var(--gcid-g29i1zxpdl) !important;
+    }
+    .et_pb_image_2 {
+        filter: brightness(0%) invert(100%);
+        grid-column: span 2 !important;
+    }
+    @media only screen and (max-width: 1024px) {
+        .et_pb_row_0 {
+            flex-wrap: nowrap;
+        }
+    }
+    @media only screen and (max-width: 980px) {
+        .et-l--header > .et_builder_inner_content .et_pb_section.et_pb_section_0_tb_header {
+            background-color: RGBA(255, 255, 255, 0) !important;
+        }
+        .et_pb_section_0 {
+            background-image: url('https://acumenfl.com/wp-content/uploads/Luxury-hotel-exterior-at-dusk-city-skyline-behind.webp') !important;
+            min-height: 74vh;
+        }
+        .et_pb_row_0 {
+            flex-wrap: nowrap;
+        }
+        .et_pb_menu_0_tb_header.et_pb_menu {
+            background-color: RGBA(255, 255, 255, 0);
+        }
+        .et_pb_menu_0_tb_header .et_pb_menu_inner_container {
+            justify-content: space-between;
+        }
+        .et_pb_menu_0_tb_header.et_pb_menu .nav li ul,
+        .et_pb_menu_0_tb_header.et_pb_menu .et_mobile_menu,
+        .et_pb_menu_0_tb_header .et_mobile_menu ul {
+            background-color: #ffffff !important;
+        }
+        .et_pb_menu_0_tb_header .et_pb_menu__wrap {
+            justify-content: flex-end !important;
+        }
+        .et_pb_menu_0_tb_header {
+            text-align: right;
+        }
+        .et-l--post > .et_builder_inner_content .et_pb_section.et_pb_section_1 {
+            background-color: var(--gcid-j1k7t1bzd6) !important;
+        }
+        .et_pb_column_1 {
+            --horizontal-gap: 24px;
+            --column-count: 2;
+            grid-template-columns: repeat(var(--column-count), minmax(0, 1fr));
+            grid-template-rows: none;
+            grid-auto-rows: auto;
+            grid-auto-flow: row;
+            --et-pb-icon-self-align: center;
+        }
+        .et_pb_column_1 > [class*='et_flex_column'] {
+            --horizontal-gap-parent: 24px;
+        }
+        .et_pb_image_1 {
+            grid-row: span 2 !important;
+        }
+        .et_pb_image_1 .et_pb_image_wrap img {
+            height: 120px;
+            width: auto;
+        }
+        .et_pb_column_2 {
+            --column-count: 3;
+            grid-template-columns: repeat(var(--column-count), minmax(0, 1fr));
+            grid-template-rows: none;
+            grid-auto-rows: auto;
+            grid-auto-flow: row;
+            align-items: center;
+            --et-pb-icon-self-align: center;
+        }
+        .et_pb_number_counter_2 {
+            grid-column: span 2 !important;
+        }
+    }
+    @media only screen and (max-width: 767px) {
+        .et_pb_section_0 {
+            min-height: 64vh;
+        }
+        .et_pb_row_0 {
+            flex-wrap: wrap;
+        }
+        .et_pb_menu_0_tb_header .et_pb_menu_inner_container {
+            justify-content: space-between;
+        }
+        .et_pb_menu_0_tb_header .et_pb_menu__wrap {
+            justify-content: flex-end !important;
+        }
+        .et_pb_menu_0_tb_header {
+            text-align: right;
+        }
+        .et_pb_number_counter_0,
+        .et_pb_number_counter_1 {
+            padding-right: 0px;
+            padding-bottom: 10px;
+            width: 100%;
+            margin-left: 0;
+            margin-right: auto;
+            border-right-width: 0px;
+            border-right-color: hsl(from var(--gcid-g29i1zxpdl) calc(h + 0) calc(s + 0) calc(l + 0) / 0.5);
+            border-right-style: solid;
+            border-bottom-width: 1px;
+            border-bottom-color: hsl(from var(--gcid-g29i1zxpdl) calc(h + 0) calc(s + 0) calc(l + 0) / 0.5);
+            border-bottom-style: solid;
+        }
+        .et_pb_image_0,
+        .et_pb_image_2 {
+            grid-column: span 3 !important;
+        }
+        .et_pb_row_1 {
+            --horizontal-gap: 24px;
+            flex-wrap: wrap;
+        }
+        .et_pb_row_1 > [class*='et_flex_column'],
+        .et_pb_column_1 > [class*='et_flex_column'] {
+            --horizontal-gap-parent: 24px;
+        }
+        .et_pb_column_1 {
+            --horizontal-gap: 24px;
+            --vertical-gap: 20px;
+            --column-count: 1;
+            grid-template-columns: repeat(var(--column-count), minmax(0, 1fr));
+            grid-template-rows: none;
+            grid-auto-rows: auto;
+            grid-auto-flow: row;
+            --et-pb-icon-self-align: center;
+        }
+        .et_pb_text_1 .et_pb_text_inner {
+            font-size: 16px;
+        }
+        .et_pb_image_1 {
+            grid-column: span 2 !important;
+            grid-row: span 2 !important;
+        }
+        .et_pb_image_1 .et_pb_image_wrap img {
+            height: 160px;
+            width: auto;
+        }
+        .et_pb_column_2 {
+            --column-count: 5;
+            grid-template-columns: repeat(var(--column-count), minmax(0, 1fr));
+            grid-template-rows: none;
+            grid-auto-rows: auto;
+            grid-auto-flow: row;
+            align-items: center;
+            --et-pb-icon-self-align: center;
+        }
+        .et_pb_number_counter_2 {
+            padding-right: 0px;
+            padding-bottom: 10px;
+            width: 100%;
+            margin-left: 0;
+            margin-right: auto;
+            grid-column: span 1 !important;
+            border-right-width: 0px;
+            border-right-color: hsl(from var(--gcid-g29i1zxpdl) calc(h + 0) calc(s + 0) calc(l + 0) / 0.5);
+            border-right-style: solid;
+            border-bottom-width: 1px;
+            border-bottom-color: hsl(from var(--gcid-g29i1zxpdl) calc(h + 0) calc(s + 0) calc(l + 0) / 0.5);
+            border-bottom-style: solid;
+        }
+    }
+</style>
